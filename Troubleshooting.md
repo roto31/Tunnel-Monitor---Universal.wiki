@@ -8,7 +8,7 @@ Most VPN outages are not dramatic—they are **misleading**. The icon is green, 
 
 Dual-audience format modeled after [legacy/Public/docs/troubleshooting.md](Troubleshooting-Legacy-Public): **quick steps** for operators, **technical depth** for engineers. Tone: [brand/narrative-and-voice.md](Brand-and-Voice).
 
-**External sharing:** Optional [status portal](Status-Portal) returns redacted diagnostics only—see [security/threat-model.md](Security-Threat-Model).
+**External sharing:** Optional [status portal](Status-Portal) returns redacted diagnostics only—see [threat model](Security-Threat-Model).
 
 ```mermaid
 flowchart LR
