@@ -39,7 +39,7 @@ The engine does **not** call vendor VPN APIs — ICMP + DNS + optional SSH only.
 
 ```mermaid
 sequenceDiagram
-    participant SCH as launchd/systemd
+    participant SCH as launchd or systemd
     participant ENG as monitor-engine.sh
     participant NET as Network
     participant SSH as ssh-gateway-state
@@ -48,13 +48,17 @@ sequenceDiagram
     participant FS as state.json
 
     SCH->>ENG: check
-    ENG->>NET: ping REMOTE_LAN_IP, WAN, 1.1.1.1; dig DDNS
+    ENG->>NET: ping REMOTE_LAN_IP
+    ENG->>NET: ping REMOTE_WAN_IP
+    ENG->>NET: ping 1.1.1.1
+    ENG->>NET: dig REMOTE_DDNS
     ENG->>SSH: gateway dedup
-    SSH->>GW: cat state
-    GW-->>ENG: N:UP or N:DOWN
+    SSH->>GW: cat state file
+    GW-->>SSH: state line UP or DOWN
+    SSH-->>ENG: reachable and state
     ENG->>ENG: tm_compute_diagnosis
-    alt threshold + alert
-        ENG->>SMTP: email unless dedup suppress
+    alt threshold crossed
+        ENG->>SMTP: alert or suppress dedup
     end
     ENG->>FS: atomic write
     ENG-->>SCH: exit 0
