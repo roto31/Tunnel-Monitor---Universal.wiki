@@ -1,31 +1,49 @@
-# Troubleshooting
+> **Canonical source:** [README.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/troubleshooting/README.md) — sync via `python3 scripts/sync-wiki-troubleshooting.py`.
 
-[docs/troubleshooting.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/troubleshooting.md)
+---
 
-## First steps
+# uvpn troubleshooting index
+
+Dual-audience runbooks modeled after [legacy/Public/docs/troubleshooting.md](Troubleshooting-Legacy-Public): **quick steps** for operators, **technical depth** for engineers.
+
+## Universal (all `vpn_type` values)
+
+| Document | Contents |
+|----------|----------|
+| [universal.md](Troubleshooting-Universal) | Diagnosis codes, alert timing, master decision flow, GUI/CLI tools |
+
+## Per-platform workflows
+
+Each guide includes symptom tables, **Mermaid troubleshooting flowcharts**, adapter CLI checks, log locations, and mapping to uvpn diagnoses.
+
+| Platform | `vpn_type` | Guide |
+|----------|------------|--------|
+| OpenVPN | `openvpn` | [openvpn.md](Troubleshooting-OpenVPN) |
+| WireGuard | `wireguard` | [wireguard.md](Troubleshooting-WireGuard) |
+| IPsec / IKEv2 | `ipsec`, `ikev2` | [ipsec-ikev2.md](Troubleshooting-IPsec-IKEv2) |
+| Cisco Secure Client | `cisco_anyconnect` | [cisco-anyconnect.md](Troubleshooting-Cisco-AnyConnect) |
+| FortiClient | `fortinet`, `forticlient` | [fortinet-forticlient.md](Troubleshooting-Fortinet) |
+| GlobalProtect | `globalprotect`, `gp` | [palo-alto-globalprotect.md](Troubleshooting-GlobalProtect) |
+| Pulse / Ivanti ISAC | `pulse`, `ivanti` | [pulse-ivanti.md](Troubleshooting-Pulse-Ivanti) |
+| Generic reachability | `generic` | [generic.md](Troubleshooting-Generic) |
+
+## Product guides (install + CLI reference)
+
+Platform setup and incorporated vendor material: [../vpn-solutions/README.md](VPN-Research).
+
+## First commands (every install)
 
 ```bash
 uvpn preflight
 uvpn check
 uvpn explain
-cat ~/.config/uvpn/state.json
+uvpn statistics   # when implemented for your build
 ```
 
-## Common diagnoses
+| Path | Role |
+|------|------|
+| `~/.config/uvpn/config.json` (Linux) | Monitor configuration |
+| `/etc/uvpn/config.json` | systemd deployment |
+| `~/.config/uvpn/state.json` | Last snapshot + diagnosis |
 
-| Diagnosis | Action |
-|-----------|--------|
-| `TUNNEL_DOWN` | Check VPN daemon, routes, firewall |
-| `REMOTE_INTERNET_DOWN` | Remote site ISP/gateway |
-| `OUR_INTERNET_DOWN` | Local internet / default route |
-| `DDNS_DRIFT` | Fix DDNS or update `remote_wan_ip` |
-| `VPN_DAEMON_DOWN` | Restart VPN service |
-| `UNSUPPORTED_VPN_TYPE` | Use `generic` or pick supported adapter |
-
-## No GTK on Linux
-
-Use [Universal Terminal TUI](Universal-Terminal-TUI).
-
-## Stale macOS menu bar
-
-Run `uvpn check` or add launchd timer — see [macOS Install](macOS-Install).
+Legacy site-specific bash monitor: [../../legacy/Public/docs/troubleshooting.md](../../legacy/Public/docs/troubleshooting.md) (UniFi gateway SSH dedup, WAN Guard — **not** part of uvpn core).

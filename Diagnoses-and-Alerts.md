@@ -1,48 +1,46 @@
-# Diagnoses and Alerts
+# Diagnoses and alerts (uvpn)
 
-Diagnosis is computed **once per check**; first matching branch wins. See [Core Engine](Core-Engine).
+Universal build — diagnosis from `src/uvpn/core/diagnosis.py`. Legacy bash codes (`GATEWAY_UNREACHABLE`, `DISAGREEMENT`) are documented under [Troubleshooting-Legacy-Public](Troubleshooting-Legacy-Public).
 
-## Diagnosis codes
+## Diagnosis codes (first match wins)
 
-| Code | Meaning | Email? |
-|------|---------|--------|
-| `HEALTHY` | Tunnel ping OK | Recovery email if was DOWN |
-| `OUR_INTERNET_DOWN` | Local internet down | **No** (counter frozen) |
-| `GATEWAY_UNREACHABLE` | Tunnel down, SSH to gateway failed | Yes |
-| `DISAGREEMENT` | Gateway says `0:UP`, LAN sees down | Yes |
-| `DDNS_DRIFT` | DDNS ≠ expected public IP | Yes (after threshold) |
-| `REMOTE_INTERNET_DOWN` | Remote WAN unreachable | Yes |
-| `TUNNEL_DOWN` | Tunnel ping fails, else OK | Yes |
+| Code | Meaning | Typical traffic light |
+|------|---------|------------------------|
+| `HEALTHY` | LAN probe OK | green |
+| `OUR_INTERNET_DOWN` | Local internet probe failed | yellow; counter frozen |
+| `VPN_DAEMON_DOWN` | Vendor CLI: not connected / service down | yellow → red |
+| `VPN_NEGOTIATION_FAILED` | CLI connected, LAN probe failed (split tunnel) | yellow → red |
+| `DDNS_DRIFT` | `remote_ddns` ≠ `remote_wan_ip` | yellow → red |
+| `REMOTE_INTERNET_DOWN` | `remote_wan` probe failed | yellow → red |
+| `TUNNEL_DOWN` | LAN down, WAN/DNS looked OK | yellow → red |
+| `UNSUPPORTED` | Missing binary / unknown layout | grey |
+| `UNKNOWN` | Incomplete config / first run | grey |
 
-Legacy: `UDR7_UNREACHABLE`, `ROUTER_UNREACHABLE` — same intent as `GATEWAY_UNREACHABLE`.
+**CLI:** `uvpn explain` · **GUI:** diagnosis panel after refresh
+
+## Legacy mapping
+
+| Legacy (tunnel-monitor) | uvpn |
+|-------------------------|------|
+| `DISAGREEMENT` | `VPN_NEGOTIATION_FAILED` (when CLI says connected) |
+| `TUNNEL_DOWN` | `TUNNEL_DOWN` or `VPN_NEGOTIATION_FAILED` |
+| `GATEWAY_UNREACHABLE` | Not used — no gateway SSH dedup in uvpn |
 
 ## Alert timing
 
-- Check interval: **5 minutes**
-- Default threshold: **3** failures → ~**15 minutes** before first alert
-- Recovery: one email + banner when tunnel returns after DOWN state
-- Re-alert while DOWN: **suppressed** (no email spam)
+| Setting | Default |
+|---------|---------|
+| Check interval | 300 s (5 min) |
+| `failure_threshold` | 3 (~15 min to DOWN) |
 
-## Dedup suppress (LAN client)
+`OUR_INTERNET_DOWN` does not increment failure count.
 
-When gateway is reachable and state is `N:DOWN`, LAN client **suppresses email** but still shows banner / updates menu bar — unless diagnosis is `GATEWAY_UNREACHABLE` or `DISAGREEMENT`.
+## Full runbooks + flowcharts
 
-## Runbook snippets
+| Topic | Wiki |
+|-------|------|
+| Universal decision tree | [Troubleshooting-Universal](Troubleshooting-Universal) |
+| Index | [Troubleshooting](Troubleshooting) |
+| Per platform | [Troubleshooting-OpenVPN](Troubleshooting-OpenVPN), [WireGuard](Troubleshooting-WireGuard), [IPsec](Troubleshooting-IPsec-IKEv2), [Cisco](Troubleshooting-Cisco-AnyConnect), [Fortinet](Troubleshooting-Fortinet), [GlobalProtect](Troubleshooting-GlobalProtect), [Pulse](Troubleshooting-Pulse-Ivanti), [Generic](Troubleshooting-Generic) |
 
-| Diagnosis | GUI / CLI |
-|-----------|-----------|
-| Any code | Popover → **Technical detail** or `tunnel-check --explain` |
-| Preflight | Popover → **Preflight** or `tunnel-check --preflight` |
-
-| Diagnosis | Action |
-|-----------|--------|
-| `TUNNEL_DOWN` | SSH gateway; check VPN daemon logs |
-| `DDNS_DRIFT` | Update DDNS A record to match `REMOTE_WAN_IP` |
-| `REMOTE_INTERNET_DOWN` | Wait / contact remote site |
-| `GATEWAY_UNREACHABLE` | Verify gateway power, SSH, firewall |
-| `DISAGREEMENT` | Compare LAN routing vs gateway; ping gateway LAN IP |
-| `OUR_INTERNET_DOWN` | Fix local internet; no tunnel alert sent |
-
-Runbook source: `vendor/core/lib/operator-explain.sh` + `DiagnosisReference.swift`.
-
-Full runbook: [Public/docs/troubleshooting.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/Public/docs/troubleshooting.md)
+Repo: [docs/troubleshooting/](https://github.com/roto31/Tunnel-Monitor---Universal/tree/main/docs/troubleshooting)
