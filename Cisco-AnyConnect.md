@@ -1,12 +1,12 @@
 # Cisco AnyConnect / Secure Client
 
-**Full guide (repo):** [cisco-anyconnect.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/cisco-anyconnect.md)
+**Full guide (repo):** [cisco-anyconnect.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/cisco-anyconnect.md)
 
 **vpn_type:** `cisco_anyconnect` | **Pinned:** Secure Client 5.x
 
 ## Visual reference
 
-![Secure Client topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/cisco-architecture.png)
+![Secure Client topology](images/cisco-architecture.png)
 
 ## Diagrams
 

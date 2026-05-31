@@ -1,12 +1,12 @@
 # OpenVPN
 
-**Full guide (repo):** [openvpn.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/openvpn.md)
+**Full guide (repo):** [openvpn.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/openvpn.md)
 
 **vpn_type:** `openvpn`
 
 ## Visual reference
 
-![OpenVPN topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/openvpn-architecture.png)
+![OpenVPN topology](images/openvpn-architecture.png)
 
 ## Diagrams
 

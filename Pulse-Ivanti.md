@@ -1,6 +1,6 @@
 # Pulse / Ivanti
 
-**Full incorporated guide (repo):** [pulse-ivanti.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/pulse-ivanti.md)
+**Full incorporated guide (repo):** [pulse-ivanti.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/pulse-ivanti.md)
 
 **vpn_type:** `pulse` | **Pinned:** ISAC 22.x
 
@@ -10,7 +10,7 @@ Product material below is reworded from Ivanti administration publications. Auth
 
 ## Visual reference
 
-![Ivanti ISAC topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/pulse-architecture.png)
+![Ivanti ISAC topology](images/pulse-architecture.png)
 
 ---
 

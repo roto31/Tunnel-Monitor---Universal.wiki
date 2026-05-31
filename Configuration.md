@@ -46,7 +46,7 @@ Legacy `ROUTER_*` and `UDR7_*` keys are accepted for entire core 2.x.
 
 Sanitized templates use `REPLACE_WITH_*` tokens. Full table:
 
-[Public/PLACEHOLDERS.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/Public/PLACEHOLDERS.md)
+[Public/PLACEHOLDERS.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/Public/PLACEHOLDERS.md)
 
 ## LaunchDaemon label (Mac)
 

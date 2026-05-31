@@ -1,12 +1,12 @@
 # Fortinet FortiClient
 
-**Full guide (repo):** [fortinet-forticlient.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/fortinet-forticlient.md)
+**Full guide (repo):** [fortinet-forticlient.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/fortinet-forticlient.md)
 
 **vpn_type:** `fortinet` | **Pinned:** FortiClient 7.4.x
 
 ## Visual reference
 
-![FortiClient topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/fortinet-architecture.png)
+![FortiClient topology](images/fortinet-architecture.png)
 
 ## Diagrams
 

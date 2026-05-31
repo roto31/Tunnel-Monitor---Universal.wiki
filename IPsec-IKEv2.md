@@ -1,12 +1,12 @@
 # IPsec / IKEv2
 
-**Full guide (repo):** [ipsec-ikev2.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/ipsec-ikev2.md)
+**Full guide (repo):** [ipsec-ikev2.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/ipsec-ikev2.md)
 
 **vpn_type:** `ipsec` or `ikev2`
 
 ## Visual reference
 
-![strongSwan topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/ipsec-architecture.png)
+![strongSwan topology](images/ipsec-architecture.png)
 
 ## Diagrams
 

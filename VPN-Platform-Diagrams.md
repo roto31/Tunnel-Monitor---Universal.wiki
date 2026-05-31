@@ -1,8 +1,8 @@
 # VPN platform diagrams
 
-Mermaid diagrams and visual assets mirroring incorporated vendor documentation structure. Full guides: [docs/vpn-solutions/](https://github.com/roto1231/Tunnel-Monitor---Universal/tree/main/docs/vpn-solutions).
+Mermaid diagrams and visual assets mirroring incorporated vendor documentation structure. Full guides: [docs/vpn-solutions/](https://github.com/roto31/Tunnel-Monitor---Universal/tree/main/docs/vpn-solutions).
 
-**Visual assets (PNG + SVG source):** [docs/vpn-solutions/assets/](https://github.com/roto1231/Tunnel-Monitor---Universal/tree/main/docs/vpn-solutions/assets) — original uvpn-authored topology illustrations (PNG embedded; SVG for editing).
+**Visual assets (PNG + SVG source):** [docs/vpn-solutions/assets/](https://github.com/roto31/Tunnel-Monitor---Universal/tree/main/docs/vpn-solutions/assets) — original uvpn-authored topology illustrations (PNG embedded; SVG for editing).
 
 ## Diagram types (every platform)
 
@@ -17,13 +17,13 @@ Mermaid diagrams and visual assets mirroring incorporated vendor documentation s
 
 | Platform | Wiki | Repo guide | Visual |
 |----------|------|------------|--------|
-| OpenVPN | [OpenVPN](OpenVPN) | [openvpn.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/openvpn.md) | [PNG](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/openvpn-architecture.png) |
-| WireGuard | [WireGuard](WireGuard) | [wireguard.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/wireguard.md) | [PNG](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/wireguard-architecture.png) |
-| IPsec/IKEv2 | [IPsec IKEv2](IPsec-IKEv2) | [ipsec-ikev2.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/ipsec-ikev2.md) | [PNG](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/ipsec-architecture.png) |
-| Cisco Secure Client | [Cisco AnyConnect](Cisco-AnyConnect) | [cisco-anyconnect.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/cisco-anyconnect.md) | [PNG](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/cisco-architecture.png) |
-| FortiClient | [Fortinet](Fortinet-FortiClient) | [fortinet-forticlient.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/fortinet-forticlient.md) | [PNG](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/fortinet-architecture.png) |
-| GlobalProtect | [GlobalProtect](Palo-Alto-GlobalProtect) | [palo-alto-globalprotect.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/palo-alto-globalprotect.md) | [PNG](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/globalprotect-architecture.png) |
-| Pulse/Ivanti | [Pulse Ivanti](Pulse-Ivanti) | [pulse-ivanti.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/pulse-ivanti.md) | [PNG](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/pulse-architecture.png) |
+| OpenVPN | [OpenVPN](OpenVPN) | [openvpn.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/openvpn.md) | [PNG](images/openvpn-architecture.png) |
+| WireGuard | [WireGuard](WireGuard) | [wireguard.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/wireguard.md) | [PNG](images/wireguard-architecture.png) |
+| IPsec/IKEv2 | [IPsec IKEv2](IPsec-IKEv2) | [ipsec-ikev2.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/ipsec-ikev2.md) | [PNG](images/ipsec-architecture.png) |
+| Cisco Secure Client | [Cisco AnyConnect](Cisco-AnyConnect) | [cisco-anyconnect.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/cisco-anyconnect.md) | [PNG](images/cisco-architecture.png) |
+| FortiClient | [Fortinet](Fortinet-FortiClient) | [fortinet-forticlient.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/fortinet-forticlient.md) | [PNG](images/fortinet-architecture.png) |
+| GlobalProtect | [GlobalProtect](Palo-Alto-GlobalProtect) | [palo-alto-globalprotect.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/palo-alto-globalprotect.md) | [PNG](images/globalprotect-architecture.png) |
+| Pulse/Ivanti | [Pulse Ivanti](Pulse-Ivanti) | [pulse-ivanti.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/pulse-ivanti.md) | [PNG](images/pulse-architecture.png) |
 
 ## Enterprise comparison
 

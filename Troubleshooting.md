@@ -1,6 +1,6 @@
 # Troubleshooting
 
-[docs/troubleshooting.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/troubleshooting.md)
+[docs/troubleshooting.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/troubleshooting.md)
 
 ## First steps
 

@@ -1,6 +1,6 @@
 # CLI
 
-Full guide: [docs/platform-linux/cli-usage.md](https://github.com/roto1231/XCode Projects/Tunnel-Monitor---Universal/blob/main/docs/platform-linux/cli-usage.md)
+Full guide: [docs/platform-linux/cli-usage.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/platform-linux/cli-usage.md)
 
 ## Commands
 

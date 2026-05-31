@@ -28,4 +28,4 @@ wan-guard --status
 - Generic Linux adapter (not bundled)
 - Single-WAN sites (unnecessary)
 
-Details: [Public/docs/wan-guard-openvpn-failover.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/Public/docs/wan-guard-openvpn-failover.md)
+Details: [Public/docs/wan-guard-openvpn-failover.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/Public/docs/wan-guard-openvpn-failover.md)

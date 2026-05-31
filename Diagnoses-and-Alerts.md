@@ -45,4 +45,4 @@ When gateway is reachable and state is `N:DOWN`, LAN client **suppresses email**
 
 Runbook source: `vendor/core/lib/operator-explain.sh` + `DiagnosisReference.swift`.
 
-Full runbook: [Public/docs/troubleshooting.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/Public/docs/troubleshooting.md)
+Full runbook: [Public/docs/troubleshooting.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/Public/docs/troubleshooting.md)

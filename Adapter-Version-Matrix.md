@@ -2,7 +2,7 @@
 
 Enterprise adapter supported client builds for **uvpn v1.0.0**.
 
-Full document: [docs/architecture/adapter-version-matrix.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/architecture/adapter-version-matrix.md)
+Full document: [docs/architecture/adapter-version-matrix.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/architecture/adapter-version-matrix.md)
 
 ## Summary
 

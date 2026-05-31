@@ -1,12 +1,12 @@
 # WireGuard
 
-**Full guide (repo):** [wireguard.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/wireguard.md)
+**Full guide (repo):** [wireguard.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/wireguard.md)
 
 **vpn_type:** `wireguard`
 
 ## Visual reference
 
-![WireGuard topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/wireguard-architecture.png)
+![WireGuard topology](images/wireguard-architecture.png)
 
 ## Diagrams
 

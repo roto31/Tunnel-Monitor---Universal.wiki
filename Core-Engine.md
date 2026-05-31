@@ -52,4 +52,4 @@ bats vendor/core/tests/
 bash scripts/vendor-core.sh verify
 ```
 
-Full contract: [CONTRACT.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/vendor/core/CONTRACT.md)
+Full contract: [CONTRACT.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/vendor/core/CONTRACT.md)

@@ -2,7 +2,7 @@
 
 Periodic `uvpn check` without manual cron.
 
-Full guide: [docs/deploy/scheduling.md](https://github.com/roto1231/XCode Projects/Tunnel-Monitor---Universal/blob/main/docs/deploy/scheduling.md)
+Full guide: [docs/deploy/scheduling.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/deploy/scheduling.md)
 
 ## Linux (systemd)
 

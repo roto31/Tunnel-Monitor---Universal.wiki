@@ -1,12 +1,12 @@
 # Palo Alto GlobalProtect
 
-**Full guide (repo):** [palo-alto-globalprotect.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/palo-alto-globalprotect.md)
+**Full guide (repo):** [palo-alto-globalprotect.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/palo-alto-globalprotect.md)
 
 **vpn_type:** `globalprotect` | **Pinned:** GP 6.x
 
 ## Visual reference
 
-![GlobalProtect topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/globalprotect-architecture.png)
+![GlobalProtect topology](images/globalprotect-architecture.png)
 
 ## Diagrams
 
