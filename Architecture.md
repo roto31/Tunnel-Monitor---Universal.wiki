@@ -1,10 +1,14 @@
+> **Canonical source:** [docs/wiki/Architecture.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/wiki/Architecture.md) — sync via `python3 scripts/sync-wiki-all.py`.
+
+---
+
 # Architecture
 
 uvpn uses a **layered, adapter-based** design. All interfaces share one Python `MonitorEngine` via **MonitorAPI**.
 
 Full documentation with Mermaid diagrams:
 
-**[docs/architecture/system-design.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/architecture/system-design.md)**
+**[system-design.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/architecture/system-design.md)** · **[VPN platform diagrams](VPN-Platform-Diagrams)**
 
 ## Layers
 
@@ -15,6 +19,7 @@ flowchart TB
         TUI[TUI]
         LGUI[Linux GTK]
         MGUI[macOS Swift]
+        SD[statusd optional]
     end
     subgraph API[MonitorAPI]
         MV[MonitorView]
@@ -24,6 +29,7 @@ flowchart TB
         PROB[Universal probes]
         DIAG[Diagnosis]
         ST[state.json]
+        RED[PublicStatusDTO]
     end
     subgraph AD[Adapters]
         OV[OpenVPN]
@@ -37,6 +43,8 @@ flowchart TB
     TUI --> API
     LGUI --> API
     MGUI --> ST
+    ST --> RED
+    RED --> SD
     API --> ENG
     ENG --> PROB
     ENG --> AD
@@ -44,21 +52,34 @@ flowchart TB
     ENG --> ST
 ```
 
+## Status portal (optional, v1.1)
+
+```mermaid
+flowchart LR
+    CHECK[uvpn check timer] --> ST[state.json]
+    ST --> RED[PublicStatusDTO DLP]
+    RED --> SD[uvpn-statusd TLS]
+    SD --> PHONE[Private overlay client]
+    SD -.->|never| CHECK
+```
+
+NIST-aligned design: [Security-NIST-Architecture](Security-NIST-Architecture) · Install: [Status-Portal](Status-Portal)
+
 ## Rules
 
 1. **GUIs invoke MonitorAPI or read `state.json`** — no embedded probe logic in Swift/GTK.
 2. **Adapters never raise** — they return `AdapterStatus`; the engine always completes a cycle.
 3. **Universal probes always run** — ICMP to remote LAN/WAN, DDNS drift, local internet check.
+4. **Status portal is read-only** — Bearer auth, DLP redaction, no remote `check`. See [Security](Security) and [Status Portal](Status-Portal).
 
 ## Repository layout
 
 | Path | Role |
 |------|------|
-| `src/uvpn/` | Python package |
-| `src/cli/`, `scripts/` | CLI wrappers |
-| `src/gui-linux/`, `src/gui-macos/` | Native GUIs |
-| `src/deploy/` | systemd + LaunchAgent |
-| `docs/` | Architecture, research, guides |
+| `src/uvpn/` | Python package (core, security, statusd) |
+| `src/deploy/` | systemd, LaunchAgent, `uvpn-statusd` unit |
+| `docs/security/` | NIST portal architecture, threat model, verification |
+| `docs/architecture/` | System design, platform diagrams |
 | `legacy/` | Archived bash monitor |
 
 ## Extensibility

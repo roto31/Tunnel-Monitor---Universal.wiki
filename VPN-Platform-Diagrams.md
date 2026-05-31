@@ -1,29 +1,70 @@
+> **Canonical source:** [vpn-platform-diagrams.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/architecture/vpn-platform-diagrams.md) — sync via `python3 scripts/sync-wiki-platform-diagrams.py`.
+
+---
+
 # VPN platform diagrams
 
-Mermaid diagrams and visual assets mirroring incorporated vendor documentation structure. Full guides: [docs/vpn-solutions/](https://github.com/roto31/Tunnel-Monitor---Universal/tree/main/docs/vpn-solutions).
+Mermaid diagrams and visual assets for vendor guides under [../vpn-solutions/](VPN-Research). Wiki mirror: regenerate with `python3 scripts/sync-wiki-vpn-guides.py` and edit this file for index pages.
 
-**Visual assets (PNG + SVG source):** [docs/vpn-solutions/assets/](https://github.com/roto31/Tunnel-Monitor---Universal/tree/main/docs/vpn-solutions/assets) — original uvpn-authored topology illustrations (PNG embedded; SVG for editing).
+**Visual assets (PNG + SVG):** [../vpn-solutions/assets/](images)
 
-## Diagram types (every platform)
+---
+
+## System interfaces (v1.1)
+
+```mermaid
+flowchart TB
+    subgraph ifaces [Interfaces]
+        CLI[uvpn CLI]
+        TUI[uvpn-tui]
+        LGUI[Linux GTK]
+        MGUI[macOS Swift]
+        SD[uvpn-statusd optional]
+    end
+    subgraph core [Python core]
+        API[MonitorAPI]
+        ENG[MonitorEngine]
+        ST[state.json]
+        RED[PublicStatusDTO]
+    end
+    CLI --> API
+    TUI --> API
+    LGUI --> API
+    API --> ENG
+    ENG --> ST
+    MGUI --> ST
+    ST --> RED
+    RED --> SD
+```
+
+Full design: [system-design.md](Architecture) · Security: [../security/nist-portal-architecture.md](Security-NIST-Architecture)
+
+---
+
+## Diagram types (every platform guide)
 
 | Diagram | Purpose |
 |---------|---------|
 | Visual reference | Static PNG topology (repo `assets/`) |
 | Product architecture | Vendor admin / user guide topology |
 | Connection lifecycle | Vendor session states + exit codes where applicable |
-| uvpn monitoring flow | Adapter CLI path + universal probes + diagnosis |
+| uvpn monitoring flow | Adapter CLI + probes + diagnosis + state.json + optional statusd |
+
+---
 
 ## Platform index
 
-| Platform | Wiki | Repo guide | Visual |
-|----------|------|------------|--------|
-| OpenVPN | [OpenVPN](OpenVPN) | [openvpn.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/openvpn.md) | [PNG](images/openvpn-architecture.png) |
-| WireGuard | [WireGuard](WireGuard) | [wireguard.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/wireguard.md) | [PNG](images/wireguard-architecture.png) |
-| IPsec/IKEv2 | [IPsec IKEv2](IPsec-IKEv2) | [ipsec-ikev2.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/ipsec-ikev2.md) | [PNG](images/ipsec-architecture.png) |
-| Cisco Secure Client | [Cisco AnyConnect](Cisco-AnyConnect) | [cisco-anyconnect.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/cisco-anyconnect.md) | [PNG](images/cisco-architecture.png) |
-| FortiClient | [Fortinet](Fortinet-FortiClient) | [fortinet-forticlient.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/fortinet-forticlient.md) | [PNG](images/fortinet-architecture.png) |
-| GlobalProtect | [GlobalProtect](Palo-Alto-GlobalProtect) | [palo-alto-globalprotect.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/palo-alto-globalprotect.md) | [PNG](images/globalprotect-architecture.png) |
-| Pulse/Ivanti | [Pulse Ivanti](Pulse-Ivanti) | [pulse-ivanti.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/pulse-ivanti.md) | [PNG](images/pulse-architecture.png) |
+| Platform | Guide | Visual |
+|----------|-------|--------|
+| OpenVPN | [openvpn.md](OpenVPN) | `openvpn-architecture.png` |
+| WireGuard | [wireguard.md](WireGuard) | `wireguard-architecture.png` |
+| IPsec/IKEv2 | [ipsec-ikev2.md](IPsec-IKEv2) | `ipsec-architecture.png` |
+| Cisco Secure Client | [cisco-anyconnect.md](Cisco-AnyConnect) | `cisco-architecture.png` |
+| FortiClient | [fortinet-forticlient.md](Fortinet-FortiClient) | `fortinet-architecture.png` |
+| GlobalProtect | [palo-alto-globalprotect.md](Palo-Alto-GlobalProtect) | `globalprotect-architecture.png` |
+| Pulse/Ivanti | [pulse-ivanti.md](Pulse-Ivanti) | `pulse-architecture.png` |
+
+---
 
 ## Enterprise comparison
 
@@ -34,10 +75,15 @@ flowchart TB
         P[Universal ICMP + DDNS probes]
     end
     subgraph adapters [Vendor CLI adapters v1.0]
-        F[fortinet dual CLI Linux Windows]
-        G[globalprotect gpctl or globalprotect]
-        PU[pulse pulselauncher status]
-        C[cisco_anyconnect vpn state]
+        F[fortinet]
+        G[globalprotect]
+        PU[pulse]
+        C[cisco_anyconnect]
+    end
+    subgraph consumers [Consumers]
+        CLI[CLI TUI GUI]
+        RED[PublicStatusDTO]
+        SD[statusd optional]
     end
     E --> F
     E --> G
@@ -50,7 +96,13 @@ flowchart TB
     C --> D
     P --> D
     D --> TD[TUNNEL_DOWN when CLI up + LAN fail]
+    D --> ST[state.json]
+    ST --> CLI
+    ST --> RED
+    RED --> SD
 ```
+
+---
 
 ## Pulse — monitoring flow (example)
 
@@ -63,9 +115,13 @@ flowchart TB
     CLI --> D[Diagnosis]
     EC --> D
     P --> D
-    D -->|Connected + LAN fail| TD[TUNNEL_DOWN split tunnel]
+    D -->|Connected + LAN fail| TD[VPN_NEGOTIATION_FAILED]
     D --> ST[state.json]
+    ST --> RED[PublicStatusDTO strips raw and logs]
+    RED --> SD[statusd optional HTTPS]
 ```
+
+---
 
 ## GlobalProtect — dual CLI path
 
@@ -79,7 +135,12 @@ flowchart LR
     E --> PR[ICMP probes]
     PARSER --> D[Diagnosis]
     PR --> D
+    D --> ST[state.json]
+    ST --> RED[PublicStatusDTO]
+    RED --> SD[statusd optional]
 ```
+
+---
 
 ## FortiClient — platform CLI selection
 
@@ -93,4 +154,7 @@ flowchart LR
     E --> P[ICMP probes]
     PARSE --> D[Diagnosis]
     P --> D
+    D --> ST[state.json]
+    ST --> RED[PublicStatusDTO]
+    RED --> SD[statusd optional]
 ```

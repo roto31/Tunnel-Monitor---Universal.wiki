@@ -1,3 +1,7 @@
+> **Canonical source:** [docs/wiki/Home.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/wiki/Home.md) — sync via `python3 scripts/sync-wiki-all.py`.
+
+---
+
 # Universal VPN Monitor Wiki
 
 **Connected on screen is not the same as reachable for work.**
@@ -12,7 +16,7 @@ Picture a Tuesday that should have been ordinary.
 
 **Jordan** — grad student on **Ubuntu**, **Pulse/Ivanti** “connected,” lab share unreachable for days. Fix: **Trusted Server** missing on a rebuilt image.
 
-**Alex** — freelancer, **FortiClient** + **Pulse** on one **Mac**, tired of debugging their own clients. *(On **iPhone**, client VPN is common; **uvpn does not run on iOS today**—monitor from macOS/Linux.)*
+**Alex** — freelancer, **FortiClient** + **Pulse** on one **Mac**, tired of debugging their own clients. *(On **iPhone**, client VPN is common; **uvpn does not run on iOS today**—monitor from macOS/Linux or [Status Portal](Status-Portal) on the host.)*
 
 **Sam** — twelve-person company, one “network person.” Slack: “VPN’s broken.” Stale **DDNS** after a remote DHCP change. Ten-minute fix, evening gone. Sam *is* the NOC.
 
@@ -30,9 +34,9 @@ They did not fail at technology. They failed at **visibility**: *client fine* vs
 
 **Writers:** [Brand and voice](Brand-and-Voice) · **Repo landing:** [README](https://github.com/roto31/Tunnel-Monitor---Universal#the-afternoon-everyone-remembers)
 
-**Current release:** **1.0.0** (`uvpn-v1.0.0`). Supported adapters: **OpenVPN**, **WireGuard**, **IPsec/IKEv2**, **Cisco AnyConnect**, **Fortinet**, **GlobalProtect**, **Pulse/Ivanti**, **generic**.
+**Current release:** **1.1.0** — optional NIST-aligned **status portal** (`uvpn-statusd`). **1.0.0** was first production gate. Adapters: **OpenVPN**, **WireGuard**, **IPsec/IKEv2**, **Cisco AnyConnect**, **Fortinet**, **GlobalProtect**, **Pulse/Ivanti**, **generic**.
 
-One Python engine — **CLI**, **TUI**, **Linux GTK GUI**, **macOS Swift GUI**.
+One Python engine — **CLI**, **TUI**, **Linux GTK GUI**, **macOS Swift GUI**, optional **HTTPS status portal** (private overlay).
 
 ---
 
@@ -44,6 +48,7 @@ One Python engine — **CLI**, **TUI**, **Linux GTK GUI**, **macOS Swift GUI**.
 4. [VPN platform research (cited)](VPN-Research)
 5. [VPN platform diagrams](VPN-Platform-Diagrams)
 6. [Troubleshooting](Troubleshooting)
+7. [Security](Security) · [Status portal](Status-Portal)
 
 ## Interfaces
 
@@ -54,6 +59,7 @@ One Python engine — **CLI**, **TUI**, **Linux GTK GUI**, **macOS Swift GUI**.
 | Linux GUI | [Linux GUI](Linux-GUI) |
 | macOS GUI | [macOS GUI](macOS-GUI) |
 | Operator UX | [GUI Operator Features](GUI-Operator-Features) |
+| Status portal (optional) | [Status Portal](Status-Portal) — `uvpn-statusd`, NIST hardening |
 
 ## VPN setup guides
 
@@ -70,6 +76,8 @@ One Python engine — **CLI**, **TUI**, **Linux GTK GUI**, **macOS Swift GUI**.
 - [Linux install](Linux-Install)
 - [macOS install](macOS-Install)
 - [Scheduling (systemd / LaunchAgent)](Scheduling)
+- [Status portal](Status-Portal) — LAN/Tailscale read-only API
+- [Security (NIST)](Security) — architecture, threat model, verification
 
 ## Releases
 

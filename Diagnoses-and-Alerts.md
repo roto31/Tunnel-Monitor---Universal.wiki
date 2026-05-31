@@ -1,3 +1,7 @@
+> **Canonical source:** [docs/wiki/Diagnoses-and-Alerts.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/wiki/Diagnoses-and-Alerts.md) — sync via `python3 scripts/sync-wiki-all.py`.
+
+---
+
 # Diagnoses and alerts (uvpn)
 
 Universal build — diagnosis from `src/uvpn/core/diagnosis.py`. Legacy bash codes (`GATEWAY_UNREACHABLE`, `DISAGREEMENT`) are documented under [Troubleshooting-Legacy-Public](Troubleshooting-Legacy-Public).
@@ -16,7 +20,9 @@ Universal build — diagnosis from `src/uvpn/core/diagnosis.py`. Legacy bash cod
 | `UNSUPPORTED` | Missing binary / unknown layout | grey |
 | `UNKNOWN` | Incomplete config / first run | grey |
 
-**CLI:** `uvpn explain` · **GUI:** diagnosis panel after refresh
+**CLI:** `uvpn explain` · **GUI:** diagnosis panel after refresh · **Status portal:** `GET /api/v1/diagnostics` (redacted; Bearer auth)
+
+When sharing externally, do not paste raw `state.json`—use [Status Portal](Status-Portal) or redact per [Security Threat Model](Security-Threat-Model).
 
 ## Legacy mapping
 

@@ -1,3 +1,7 @@
+> **Canonical source:** [docs/wiki/_Sidebar.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/wiki/_Sidebar.md) — sync via `python3 scripts/sync-wiki-all.py`.
+
+---
+
 **[Home](Home)**
 
 ### Universal (uvpn)
@@ -15,6 +19,13 @@
 - [Linux Install](Linux-Install)
 - [macOS Install](macOS-Install)
 - [Scheduling](Scheduling)
+- [Status Portal](Status-Portal)
+- [Security](Security)
+- [Security NIST Architecture](Security-NIST-Architecture)
+- [Security Threat Model](Security-Threat-Model)
+- [Security Verification](Security-Verification)
+- [Security Linux Hardening](Security-Linux-Hardening)
+- [Security macOS Hardening](Security-macOS-Hardening)
 - [OpenVPN](OpenVPN)
 - [WireGuard](WireGuard)
 - [IPsec IKEv2](IPsec-IKEv2)

@@ -1,3 +1,7 @@
+> **Canonical source:** [docs/wiki/Getting-Started.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/wiki/Getting-Started.md) — sync via `python3 scripts/sync-wiki-all.py`.
+
+---
+
 # Getting Started
 
 You are setting up **insurance**, not homework: a scheduled check that answers whether your VPN client’s story matches the network path you need—before a demo, a deadline, or a Slack ping at 11 p.m.
@@ -63,9 +67,20 @@ uvpn adapters
 | SSH, routers, no GUI | [Universal Terminal TUI](Universal-Terminal-TUI) |
 | Linux desktop | [Linux GUI](Linux-GUI) |
 | macOS menu bar | [macOS GUI](macOS-GUI) |
+| Phone/browser on LAN/Tailscale | [Status Portal](Status-Portal) — optional `uvpn-statusd` |
+
+## Optional: status portal (private network)
+
+```bash
+pip install -e ".[portal]"
+# Token file (chmod 0600), uvpn check, then uvpn-statusd — see Status Portal
+```
+
+Security overview: [Security](Security) (NIST CSF / SP 800-53 / SP 800-52).
 
 ## Next steps
 
 - Platform guides: [Linux Install](Linux-Install), [macOS Install](macOS-Install)
+- Diagrams: [VPN Platform Diagrams](VPN-Platform-Diagrams)
 - Enterprise: [Fortinet](Fortinet-FortiClient), [GlobalProtect](Palo-Alto-GlobalProtect), [Pulse](Pulse-Ivanti)
 - Open source: [OpenVPN](OpenVPN), [WireGuard](WireGuard), [IPsec IKEv2](IPsec-IKEv2), [Cisco AnyConnect](Cisco-AnyConnect)

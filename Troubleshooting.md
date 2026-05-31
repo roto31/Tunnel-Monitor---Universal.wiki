@@ -8,6 +8,16 @@ Most VPN outages are not dramatic—they are **misleading**. The icon is green, 
 
 Dual-audience format modeled after [legacy/Public/docs/troubleshooting.md](Troubleshooting-Legacy-Public): **quick steps** for operators, **technical depth** for engineers. Tone: [brand/narrative-and-voice.md](Brand-and-Voice).
 
+**External sharing:** Optional [status portal](Status-Portal) returns redacted diagnostics only—see [security/threat-model.md](Security-Threat-Model).
+
+```mermaid
+flowchart LR
+    CHECK[uvpn check] --> ST[state.json]
+    ST --> RED[PublicStatusDTO]
+    RED --> SD[statusd HTTPS]
+    SD -.->|read only| CHECK
+```
+
 ## Universal (all `vpn_type` values)
 
 | Document | Contents |
@@ -48,4 +58,4 @@ uvpn statistics   # when implemented for your build
 | `/etc/uvpn/config.json` | systemd deployment |
 | `~/.config/uvpn/state.json` | Last snapshot + diagnosis |
 
-Legacy site-specific bash monitor: [../../legacy/Public/docs/troubleshooting.md](../../legacy/Public/docs/troubleshooting.md) (UniFi gateway SSH dedup, WAN Guard — **not** part of uvpn core).
+Legacy site-specific bash monitor: [Troubleshooting-Legacy-Public](Troubleshooting-Legacy-Public) (UniFi gateway SSH dedup, WAN Guard — **not** part of uvpn core).
