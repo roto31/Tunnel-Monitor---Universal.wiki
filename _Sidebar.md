@@ -24,5 +24,7 @@
 ### Operate
 - [Configuration](Configuration)
 - [Diagnoses and Alerts](Diagnoses-and-Alerts)
+- [GUI operator features](GUI-Operator-Features)
+- [Releases](Releases)
 - [WAN Guard](WAN-Guard)
 - [Troubleshooting](Troubleshooting)

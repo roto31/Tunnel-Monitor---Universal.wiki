@@ -29,10 +29,14 @@ Portable **site-to-site VPN health monitoring** with a shared bash engine (`tunn
 - [VPN setup guides](VPN-Setup-Guides)
 - [Core Engine](Core-Engine)
 - [Configuration](Configuration)
+- [Tunnel Monitor App](Tunnel-Monitor-App)
+- [GUI operator features (v2.0.1)](GUI-Operator-Features)
+- [Releases](Releases)
 - [Diagnoses and Alerts](Diagnoses-and-Alerts)
 - [Troubleshooting](Troubleshooting)
 
 ## Version
 
 - **Core:** 2.0.0 (`vendor/core/VERSION`)
-- **Consumer:** see [`bundle-manifest.json`](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/bundle-manifest.json)
+- **macOS artifact:** 2.0.1 — [Releases](Releases)
+- **Consumer:** [`bundle-manifest.json`](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/bundle-manifest.json)

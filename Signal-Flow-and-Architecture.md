@@ -89,9 +89,27 @@ flowchart TD
 
 Suppress SMTP when gateway reachable, gateway state DOWN, and diagnosis is not `GATEWAY_UNREACHABLE` or `DISAGREEMENT`. Banner still fires.
 
-## UI path
+## UI path (v2.0.1)
+
+```mermaid
+sequenceDiagram
+    participant APP as Tunnel Monitor.app
+    participant FS as state.json
+    participant DR as DiagnosisReference
+    participant TC as tunnel-check
+
+    loop poll 5 to 30s
+        APP->>FS: read JSON
+        APP->>APP: stale if timestamp older than 12m
+        APP->>DR: guide for diagnosis
+    end
+    APP->>TC: Explain opens --explain
+    APP->>TC: Preflight opens --preflight
+```
 
 SwiftBar / Tunnel Monitor.app **read** `state.json` only — never ping.
+
+See [GUI Operator Features](GUI-Operator-Features).
 
 ## Optional modules (outside core)
 

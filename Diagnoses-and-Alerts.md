@@ -29,6 +29,11 @@ When gateway is reachable and state is `N:DOWN`, LAN client **suppresses email**
 
 ## Runbook snippets
 
+| Diagnosis | GUI / CLI |
+|-----------|-----------|
+| Any code | Popover → **Technical detail** or `tunnel-check --explain` |
+| Preflight | Popover → **Preflight** or `tunnel-check --preflight` |
+
 | Diagnosis | Action |
 |-----------|--------|
 | `TUNNEL_DOWN` | SSH gateway; check VPN daemon logs |
@@ -37,5 +42,7 @@ When gateway is reachable and state is `N:DOWN`, LAN client **suppresses email**
 | `GATEWAY_UNREACHABLE` | Verify gateway power, SSH, firewall |
 | `DISAGREEMENT` | Compare LAN routing vs gateway; ping gateway LAN IP |
 | `OUR_INTERNET_DOWN` | Fix local internet; no tunnel alert sent |
+
+Runbook source: `vendor/core/lib/operator-explain.sh` + `DiagnosisReference.swift`.
 
 Full runbook: [Public/docs/troubleshooting.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/Public/docs/troubleshooting.md)
