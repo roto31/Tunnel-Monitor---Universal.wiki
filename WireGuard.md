@@ -1,6 +1,6 @@
 # WireGuard
 
-[docs/adapters/wireguard.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/adapters/wireguard.md)
+[docs/vpn-solutions/wireguard.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/wireguard.md)
 
 ## Config
 

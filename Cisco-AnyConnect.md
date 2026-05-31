@@ -1,6 +1,6 @@
 # Cisco AnyConnect
 
-[docs/adapters/cisco-anyconnect.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/adapters/cisco-anyconnect.md)
+[docs/vpn-solutions/cisco-anyconnect.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/cisco-anyconnect.md)
 
 ## Config
 

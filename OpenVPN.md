@@ -1,6 +1,6 @@
 # OpenVPN
 
-[docs/adapters/openvpn.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/adapters/openvpn.md)
+[docs/vpn-solutions/openvpn.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/openvpn.md)
 
 ## Config
 

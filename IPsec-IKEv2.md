@@ -1,6 +1,6 @@
 # IPsec IKEv2
 
-[docs/adapters/ipsec.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/adapters/ipsec.md)
+[docs/vpn-solutions/ipsec-ikev2.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/ipsec-ikev2.md)
 
 ## Config
 
