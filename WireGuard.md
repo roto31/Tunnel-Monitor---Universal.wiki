@@ -226,6 +226,12 @@ Manifest: [`wireguard.yaml`](https://github.com/roto31/Tunnel-Monitor---Universa
 
 ---
 
+## Full troubleshooting runbook
+
+[troubleshooting/wireguard.md](../troubleshooting/wireguard.md) · [universal.md](../troubleshooting/universal.md)
+
+---
+
 ## Related
 
 - [research-vpn-platforms.md](VPN-Research)

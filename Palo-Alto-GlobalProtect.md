@@ -278,6 +278,12 @@ Manifest: [`palo-alto-globalprotect.yaml`](https://github.com/roto31/Tunnel-Moni
 
 ---
 
+## Full troubleshooting runbook
+
+[troubleshooting/palo-alto-globalprotect.md](../troubleshooting/palo-alto-globalprotect.md) · [universal.md](../troubleshooting/universal.md)
+
+---
+
 ## Related
 
 - [adapter-version-matrix.md](Adapter-Version-Matrix)

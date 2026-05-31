@@ -229,6 +229,12 @@ Manifest: [`cisco-anyconnect.yaml`](https://github.com/roto31/Tunnel-Monitor---U
 
 ---
 
+## Full troubleshooting runbook
+
+[troubleshooting/cisco-anyconnect.md](../troubleshooting/cisco-anyconnect.md) · [universal.md](../troubleshooting/universal.md)
+
+---
+
 ## Related
 
 - [plugin-adapters.md](Plugin-Development-Guide)

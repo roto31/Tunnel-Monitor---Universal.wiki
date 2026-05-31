@@ -244,6 +244,12 @@ Manifest: [`ipsec-ikev2.yaml`](https://github.com/roto31/Tunnel-Monitor---Univer
 
 ---
 
+## Full troubleshooting runbook
+
+[troubleshooting/ipsec-ikev2.md](../troubleshooting/ipsec-ikev2.md) · [universal.md](../troubleshooting/universal.md)
+
+---
+
 ## Related
 
 - [research-vpn-platforms.md](VPN-Research)

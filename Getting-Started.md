@@ -1,5 +1,7 @@
 # Getting Started
 
+You are setting up **insurance**, not homework: a scheduled check that answers whether your VPN client’s story matches the network path you need—before a demo, a deadline, or a Slack ping at 11 p.m.
+
 ## Prerequisites
 
 - **Python 3.11+**

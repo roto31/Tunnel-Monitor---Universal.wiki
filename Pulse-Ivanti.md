@@ -374,6 +374,12 @@ Manifest: [`pulse-ivanti.yaml`](https://github.com/roto31/Tunnel-Monitor---Unive
 
 ---
 
+## Full troubleshooting runbook
+
+Flowcharts and step-by-step workflows: [troubleshooting/pulse-ivanti.md](../troubleshooting/pulse-ivanti.md) · [universal.md](../troubleshooting/universal.md)
+
+---
+
 ## Related
 
 - [pulse-cli-contract.md](Pulse-CLI-Contract)

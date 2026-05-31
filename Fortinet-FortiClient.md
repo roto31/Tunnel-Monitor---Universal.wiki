@@ -280,6 +280,12 @@ Manifest: [`fortinet-forticlient.yaml`](https://github.com/roto31/Tunnel-Monitor
 
 ---
 
+## Full troubleshooting runbook
+
+[troubleshooting/fortinet-forticlient.md](../troubleshooting/fortinet-forticlient.md) · [universal.md](../troubleshooting/universal.md)
+
+---
+
 ## Related
 
 - [adapter-version-matrix.md](Adapter-Version-Matrix)

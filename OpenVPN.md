@@ -244,6 +244,12 @@ Manifest: [`openvpn.yaml`](https://github.com/roto31/Tunnel-Monitor---Universal/
 
 ---
 
+## Full troubleshooting runbook
+
+[troubleshooting/openvpn.md](../troubleshooting/openvpn.md) · [universal.md](../troubleshooting/universal.md)
+
+---
+
 ## Related
 
 - [plugin-adapters.md](Plugin-Development-Guide)
