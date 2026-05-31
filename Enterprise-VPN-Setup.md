@@ -1,38 +1,38 @@
-# Enterprise VPN setup
+# Enterprise VPN setup (uvpn)
 
-**No Cisco / Fortinet / Palo Alto adapter ships in this repo.**
+Enterprise SSL VPN clients are **first-class uvpn adapters** (v1.0). Each guide mirrors vendor admin-guide sections with working documentation links.
 
-Full guide: [enterprise-vpn.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/Public/docs/v2/setup/enterprise-vpn.md)
+## Guides (uniform layout)
 
-## Supported patterns
+| Product | Wiki | Repo doc |
+|---------|------|----------|
+| FortiClient | [Fortinet FortiClient](Fortinet-FortiClient) | [fortinet-forticlient.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/fortinet-forticlient.md) |
+| GlobalProtect | [Palo Alto GlobalProtect](Palo-Alto-GlobalProtect) | [palo-alto-globalprotect.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/palo-alto-globalprotect.md) |
+| Pulse / Ivanti | [Pulse Ivanti](Pulse-Ivanti) | [pulse-ivanti.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/pulse-ivanti.md) |
+| Cisco Secure Client | [Cisco AnyConnect](Cisco-AnyConnect) | [cisco-anyconnect.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/cisco-anyconnect.md) |
 
-### A — LAN client only (common)
+**Pulse/Ivanti docs:** use https://help.ivanti.com/ps/ — **not** `docs.pulsesecure.net` (retired).
 
-1. Install [Mac](Mac-LAN-Client) or [Linux](Linux-LAN-Client) LAN client.
-2. Set `REMOTE_LAN_IP`, `REMOTE_WAN_IP`, `REMOTE_DDNS` in `config.env`.
-3. Ensure ICMP to remote LAN is allowed through appliance policy.
-4. Run `tunnel-check diagnose`.
+## Typical deployment
 
-**Get:** Full diagnosis enum · **No:** appliance IPsec logs in email, gateway dedup without sidecar
+1. Install uvpn: [Getting Started](Getting-Started)
+2. Install vendor VPN client on the monitored host
+3. Set `vpn_type` to the vendor adapter (not `generic` when CLI is available)
+4. Configure probes: `remote_lan_ip`, `remote_wan_ip`, optional `remote_ddns`
+5. Enable scheduling: [Scheduling](Scheduling)
 
-### B — Linux sidecar + generic gateway
+```bash
+uvpn preflight
+uvpn check
+uvpn explain
+```
 
-1. Install [Generic Linux Gateway](Generic-Linux-Gateway) on a Linux host with routes through the VPN.
-2. LAN client SSH-reads `N:UP`/`N:DOWN` for dedup.
+## Validation
 
-**Get:** Same topology as UniFi dual vantage · **No:** vendor-specific diagnostics hook
+- Fixture-validated CLI parsers (vendor-doc excerpts)
+- [Adapter Version Matrix](Adapter-Version-Matrix)
+- [Pulse CLI Contract](Pulse-CLI-Contract)
 
-### C — Not supported
+## Legacy bash enterprise notes
 
-- Native install on ASA / FortiOS / PAN-OS
-- API/SNMP tunnel polling (not implemented)
-
-## Troubleshooting
-
-| Diagnosis | Enterprise context |
-|-----------|-------------------|
-| TUNNEL_DOWN | ACL blocking ICMP or VPN down |
-| DISAGREEMENT | Split tunnel / PBR on LAN |
-| GATEWAY_UNREACHABLE | No SSH sidecar |
-
-Provide topology details via [Information Gaps](Information-Gaps) for site-specific runbooks.
+Pre-uvpn enterprise patterns (LAN client + sidecar only): see [Legacy Overview](Legacy-Overview).

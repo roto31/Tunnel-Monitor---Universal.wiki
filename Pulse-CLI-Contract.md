@@ -1,20 +1,28 @@
 # Pulse CLI Contract
 
-Production Pulse adapter validation criteria (v1.0.0).
+**Full spec:** [docs/architecture/pulse-cli-contract.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/architecture/pulse-cli-contract.md)
 
-Full document: [docs/architecture/pulse-cli-contract.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/architecture/pulse-cli-contract.md)
+## Vendor sources (working links)
 
-## Requirements
+| Document | URL |
+|----------|-----|
+| Ivanti Product Help | https://help.ivanti.com/ps/ |
+| CLI launcher (22.x) | https://help.ivanti.com/ps/help/en_US/ISAC/22.X/ag-22.X/cli_launcher.htm |
+| Linux CLI QSG | https://help.ivanti.com/ps/help/en_US/ISAC/vNow/linux-qsg/using-linux-client-command-line.htm |
 
-1. Documented command: `pulselauncher status` or `PulseClient.sh status`
-2. Vendor admin guide reference (Ivanti Secure Access)
-3. Fixture variants parse correctly: connected, disconnected, error
+**Retired:** `docs.pulsesecure.net` — do not link.
 
-## Not sufficient for Pulse production
+## Exit criteria
 
-`vpn_type: generic` alone — reachability probes do not replace CLI validation for the Pulse adapter.
+1. Documented command: `pulselauncher status`
+2. Pinned Ivanti admin guide (links above)
+3. Fixtures: connected, disconnected, error
+
+## Not sufficient
+
+`vpn_type: generic` alone for Pulse production adapter.
 
 ## Implementation
 
-- Parser: `src/uvpn/adapters/cli_parse.py` — `parse_pulse_status()`
+- Parser: `src/uvpn/adapters/cli_parse.py`
 - Tests: `tests/test_adapters_enterprise.py`

@@ -1,31 +1,33 @@
 # OpenVPN
 
-[docs/vpn-solutions/openvpn.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/openvpn.md)
+**Full guide:** [docs/vpn-solutions/openvpn.md](https://github.com/roto1231/XCode Projects/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/openvpn.md)
 
-## Config
+**vpn_type:** `openvpn`
+
+## Vendor documentation index
+
+| Section | URL |
+|---------|-----|
+| Management interface | https://openvpn.net/community-docs/management-interface.html |
+| Protocol | https://openvpn.net/community-docs/openvpn-protocol--overview.html |
+
+## 1–9 Vendor sections
+
+See repo guide: overview, install (`management` socket), CLI (`state`/`status`), lifecycle, monitoring, auth, logs, exit codes, troubleshooting.
+
+## uvpn configuration
 
 ```json
 {
   "vpn_type": "openvpn",
-  "openvpn_management_host": "127.0.0.1",
-  "openvpn_management_port": 7505,
+  "openvpn_management": "127.0.0.1:7505",
   "remote_lan_ip": "10.8.0.1",
   "remote_wan_ip": "203.0.113.1"
 }
 ```
 
-## Requirement
-
-Enable management interface per [OpenVPN management interface](https://openvpn.net/community-docs/management-interface.html):
-
-```
-management localhost 7505
-```
-
-## Verify
+## uvpn verify
 
 ```bash
-uvpn preflight
-uvpn check
-uvpn explain
+uvpn preflight && uvpn check && uvpn explain
 ```
