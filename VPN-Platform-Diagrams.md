@@ -1,26 +1,29 @@
 # VPN platform diagrams
 
-Mermaid diagrams mirroring vendor documentation structure. Full diagrams live in repo guides under [docs/vpn-solutions/](https://github.com/roto1231/Tunnel-Monitor---Universal/tree/main/docs/vpn-solutions).
+Mermaid diagrams and visual assets mirroring incorporated vendor documentation structure. Full guides: [docs/vpn-solutions/](https://github.com/roto1231/Tunnel-Monitor---Universal/tree/main/docs/vpn-solutions).
+
+**Visual assets (SVG):** [docs/vpn-solutions/assets/](https://github.com/roto1231/Tunnel-Monitor---Universal/tree/main/docs/vpn-solutions/assets) — original uvpn-authored topology illustrations.
 
 ## Diagram types (every platform)
 
-| Diagram | Source |
-|---------|--------|
+| Diagram | Purpose |
+|---------|---------|
+| Visual reference | Static SVG topology (repo `assets/`) |
 | Product architecture | Vendor admin / user guide topology |
-| Connection lifecycle | Vendor session states |
-| uvpn monitoring flow | uvpn adapter + universal probes |
+| Connection lifecycle | Vendor session states + exit codes where applicable |
+| uvpn monitoring flow | Adapter CLI path + universal probes + diagnosis |
 
 ## Platform index
 
-| Platform | Wiki | Repo (full diagrams) |
-|----------|------|----------------------|
-| OpenVPN | [OpenVPN](OpenVPN) | [openvpn.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/openvpn.md) |
-| WireGuard | [WireGuard](WireGuard) | [wireguard.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/wireguard.md) |
-| IPsec/IKEv2 | [IPsec IKEv2](IPsec-IKEv2) | [ipsec-ikev2.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/ipsec-ikev2.md) |
-| Cisco Secure Client | [Cisco AnyConnect](Cisco-AnyConnect) | [cisco-anyconnect.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/cisco-anyconnect.md) |
-| FortiClient | [Fortinet](Fortinet-FortiClient) | [fortinet-forticlient.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/fortinet-forticlient.md) |
-| GlobalProtect | [GlobalProtect](Palo-Alto-GlobalProtect) | [palo-alto-globalprotect.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/palo-alto-globalprotect.md) |
-| Pulse/Ivanti | [Pulse Ivanti](Pulse-Ivanti) | [pulse-ivanti.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/pulse-ivanti.md) |
+| Platform | Wiki | Repo guide | Visual |
+|----------|------|------------|--------|
+| OpenVPN | [OpenVPN](OpenVPN) | [openvpn.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/openvpn.md) | [SVG](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/openvpn-architecture.svg) |
+| WireGuard | [WireGuard](WireGuard) | [wireguard.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/wireguard.md) | [SVG](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/wireguard-architecture.svg) |
+| IPsec/IKEv2 | [IPsec IKEv2](IPsec-IKEv2) | [ipsec-ikev2.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/ipsec-ikev2.md) | [SVG](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/ipsec-architecture.svg) |
+| Cisco Secure Client | [Cisco AnyConnect](Cisco-AnyConnect) | [cisco-anyconnect.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/cisco-anyconnect.md) | [SVG](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/cisco-architecture.svg) |
+| FortiClient | [Fortinet](Fortinet-FortiClient) | [fortinet-forticlient.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/fortinet-forticlient.md) | [SVG](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/fortinet-architecture.svg) |
+| GlobalProtect | [GlobalProtect](Palo-Alto-GlobalProtect) | [palo-alto-globalprotect.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/palo-alto-globalprotect.md) | [SVG](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/globalprotect-architecture.svg) |
+| Pulse/Ivanti | [Pulse Ivanti](Pulse-Ivanti) | [pulse-ivanti.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/pulse-ivanti.md) | [SVG](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/pulse-architecture.svg) |
 
 ## Enterprise comparison
 
@@ -28,13 +31,13 @@ Mermaid diagrams mirroring vendor documentation structure. Full diagrams live in
 flowchart TB
     subgraph uvpn [uvpn MonitorEngine]
         E[Engine]
-        P[Universal probes]
+        P[Universal ICMP + DDNS probes]
     end
-    subgraph adapters [Vendor CLI adapters]
-        F[fortinet]
-        G[globalprotect]
-        PU[pulse]
-        C[cisco_anyconnect]
+    subgraph adapters [Vendor CLI adapters v1.0]
+        F[fortinet dual CLI Linux Windows]
+        G[globalprotect gpctl or globalprotect]
+        PU[pulse pulselauncher status]
+        C[cisco_anyconnect vpn state]
     end
     E --> F
     E --> G
@@ -45,5 +48,49 @@ flowchart TB
     G --> D
     PU --> D
     C --> D
+    P --> D
+    D --> TD[TUNNEL_DOWN when CLI up + LAN fail]
+```
+
+## Pulse — monitoring flow (example)
+
+```mermaid
+flowchart TB
+    E[MonitorEngine] --> A[pulse adapter]
+    A -->|pulselauncher status| CLI[Parse stdout fields]
+    CLI -->|empty| EC[Supplement exit code]
+    E --> P[ICMP + DDNS probes]
+    CLI --> D[Diagnosis]
+    EC --> D
+    P --> D
+    D -->|Connected + LAN fail| TD[TUNNEL_DOWN split tunnel]
+    D --> ST[state.json]
+```
+
+## GlobalProtect — dual CLI path
+
+```mermaid
+flowchart LR
+    E[MonitorEngine] --> A[globalprotect adapter]
+    A -->|default macOS| GPCTL[gpctl show status]
+    A -->|Linux 6.x override| GPCMD[globalprotect show --status]
+    GPCTL --> PARSER[Fixture parser]
+    GPCMD --> PARSER
+    E --> PR[ICMP probes]
+    PARSER --> D[Diagnosis]
+    PR --> D
+```
+
+## FortiClient — platform CLI selection
+
+```mermaid
+flowchart LR
+    E[MonitorEngine] --> A[fortinet adapter]
+    A -->|pick binary| L[Linux forticlient vpn status]
+    A -->|pick binary| W[Windows FortiVPN --cli --status]
+    L --> PARSE[Fixture parser 7.x]
+    W --> PARSE
+    E --> P[ICMP probes]
+    PARSE --> D[Diagnosis]
     P --> D
 ```

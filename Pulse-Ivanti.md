@@ -4,7 +4,13 @@
 
 **vpn_type:** `pulse` | **Pinned:** ISAC 22.x
 
-All product material below is reworded from Ivanti administration publicationsâ€”no external vendor links.
+Product material below is reworded from Ivanti administration publications. Authoritative vendor links are in **Citations**.
+
+---
+
+## Visual reference
+
+![Ivanti ISAC topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/pulse-architecture.svg)
 
 ---
 
@@ -21,10 +27,30 @@ All product material below is reworded from Ivanti administration publicationsâ€
 ## Diagrams
 
 ```mermaid
-flowchart LR
-    ISAC --> GW[Ivanti gateway]
-    uvpn -->|status| ISAC
-    uvpn --> Probes
+flowchart TB
+    E[MonitorEngine] --> A[pulse adapter]
+    A -->|pulselauncher status| CLI[Parse stdout fields]
+    CLI -->|empty| EC[Supplement exit code]
+    E --> P[ICMP + DDNS probes]
+    CLI --> D[Diagnosis]
+    EC --> D
+    P --> D
+    D -->|Connected + LAN fail| TD[TUNNEL_DOWN split tunnel]
+    D --> ST[state.json]
+```
+
+```mermaid
+stateDiagram-v2
+    [*] --> Stopped: service down exit -1
+    Stopped --> Connecting: connect -url -u -p -r
+    Connecting --> Connected: tunnel up exit 0
+    Connecting --> Failed: gateway auth policy exit 2-8
+    Connected --> Suspended: -suspend -url
+    Suspended --> Connected: -resume -url
+    Connected --> Disconnected: -signout -url
+    Connected --> Stopped: -stop all sessions
+    Disconnected --> [*]
+    Failed --> [*]
 ```
 
 ---
@@ -47,7 +73,17 @@ flowchart LR
 { "vpn_type": "pulse", "pulse_binary": "pulselauncher", "remote_lan_ip": "10.0.0.1" }
 ```
 
+## Citations
+
+| Topic | Source |
+|-------|--------|
+| Installation | [Deploying ISAC](https://help.ivanti.com/ps/help/en_US/ISAC/22.X/ag-22.X/installation_overview.htm) |
+| CLI launcher | [Command-line Launcher](https://help.ivanti.com/ps/help/en_US/ISAC/22.X/ag-22.X/cli_launcher.htm) |
+| Linux CLI | [Linux QSG command line](https://help.ivanti.com/ps/help/en_US/ISAC/vNow/linux-qsg/using-linux-client-command-line.htm) |
+| uvpn contract | [Pulse CLI Contract](Pulse-CLI-Contract) |
+
 ## Related
 
 - [Pulse CLI Contract](Pulse-CLI-Contract)
 - [Adapter Version Matrix](Adapter-Version-Matrix)
+- [VPN Platform Diagrams](VPN-Platform-Diagrams)

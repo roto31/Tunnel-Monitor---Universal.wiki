@@ -4,15 +4,19 @@
 
 **vpn_type:** `openvpn`
 
-Incorporated material: OpenVPN management interface specification (reworded).
+## Visual reference
+
+![OpenVPN topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/openvpn-architecture.svg)
 
 ## Diagrams
 
 ```mermaid
-flowchart TB
-    uvpn -->|TCP state| MGMT[management socket]
-    MGMT --> OpenVPN
-    uvpn --> Probes
+flowchart LR
+    E[MonitorEngine] --> A[openvpn adapter]
+    A -->|openvpn_management| MGMT[management socket state]
+    E --> P[ICMP probes]
+    MGMT --> D[Diagnosis]
+    P --> D
 ```
 
 ## Summary
@@ -22,3 +26,12 @@ Management socket commands (`state`, `status`, `log`). State machine: CONNECTING
 ```json
 { "vpn_type": "openvpn", "openvpn_management": "127.0.0.1:7505", "remote_lan_ip": "10.8.0.1" }
 ```
+
+## Citations
+
+| Topic | Source |
+|-------|--------|
+| Management interface | [OpenVPN Management Interface](https://openvpn.net/community-docs/management-interface.html) |
+| Protocol detail | [management-notes.txt](https://github.com/OpenVPN/openvpn/blob/master/doc/management-notes.txt) |
+
+See [VPN Platform Diagrams](VPN-Platform-Diagrams)
