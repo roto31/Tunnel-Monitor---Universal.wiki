@@ -51,4 +51,4 @@ UI layers (SwiftBar, Tunnel Monitor.app, tray app) **read** `state.json` only �
 - **OpenVPN recover** — UniFi only, off by default
 - **Spoke templates** — `Public/spoke/` for remote-site monitors
 
-See also the [repo architecture doc](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/Public/docs/architecture.md) for Mermaid diagrams.
+See [Signal Flow and Architecture](Signal-Flow-and-Architecture) (v2 Mermaid) and the [repo architecture doc](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/Public/docs/architecture.md).

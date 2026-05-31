@@ -24,6 +24,9 @@ Portable **site-to-site VPN health monitoring** with a shared bash engine (`tunn
 
 - [Getting Started](Getting-Started)
 - [Architecture](Architecture)
+- [Signal flow (Mermaid)](Signal-Flow-and-Architecture)
+- [VPN platform compatibility](VPN-Platform-Compatibility)
+- [VPN setup guides](VPN-Setup-Guides)
 - [Core Engine](Core-Engine)
 - [Configuration](Configuration)
 - [Diagnoses and Alerts](Diagnoses-and-Alerts)
