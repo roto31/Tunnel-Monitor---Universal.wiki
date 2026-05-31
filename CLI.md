@@ -1,6 +1,6 @@
 # CLI
 
-See [docs/interfaces/cli.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/interfaces/cli.md).
+Full guide: [docs/platform-linux/cli-usage.md](https://github.com/roto1231/XCode Projects/Tunnel-Monitor---Universal/blob/main/docs/platform-linux/cli-usage.md)
 
 ## Commands
 
@@ -9,6 +9,9 @@ uvpn init-config
 uvpn preflight
 uvpn check
 uvpn status
+uvpn statistics    # alias: stats
+uvpn logs
+uvpn diagnostics
 uvpn explain
 uvpn adapters
 ```
@@ -20,3 +23,7 @@ bash scripts/uvpn check
 ```
 
 Uses `.venv` Python when present.
+
+## Exit codes
+
+- `check` returns 1 when diagnosis is not HEALTHY (expected for monitoring scripts).

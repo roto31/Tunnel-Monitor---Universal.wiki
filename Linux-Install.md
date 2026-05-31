@@ -1,6 +1,6 @@
 # Linux install
 
-[docs/platforms/linux/install.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/platforms/linux/install.md)
+Full guide: [docs/platform-linux/installation.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/platform-linux/installation.md)
 
 ## Quick install
 
@@ -14,7 +14,11 @@ uvpn init-config
 
 ## systemd timer
 
-Run `uvpn check` every 5 minutes — example unit files in repo docs.
+```bash
+sudo bash src/deploy/linux/install-systemd.sh
+```
+
+See [Scheduling](Scheduling).
 
 ## GUI packages
 

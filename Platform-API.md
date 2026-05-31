@@ -13,6 +13,9 @@ Full spec: [docs/architecture/platform-abstraction.md](https://github.com/roto31
 | `get_diagnostics()` | `uvpn diagnostics` |
 | `explain()` | `uvpn explain` |
 | `preflight()` | `uvpn preflight` |
-| `full_view()` | Used by Linux GUI |
+| `list_adapters()` | `uvpn adapters` |
+| `full_view()` | Used by Linux GTK GUI (all tabs) |
+
+macOS Swift GUI reads `state.json` directly for display and shells out to `uvpn` for Explain/Preflight/Adapters/Run check.
 
 All frontends must use this API (or CLI wrappers that call it) for capability parity.

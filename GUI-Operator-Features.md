@@ -1,17 +1,26 @@
 # GUI Operator Features
 
-v2.0.1+ menu bar enhancements. Full doc: [gui-operator-features.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/Public/docs/v2/gui-operator-features.md)
+uvpn v1.0 menu bar and GTK operator UX (Universal product — not legacy bash monitor).
 
-## Popover additions
+## Linux GTK
 
 | UI element | Behavior |
 |------------|----------|
-| **Technical detail** | Expandable runbook for current `diagnosis` |
-| **Suggested steps** | Numbered actions (same as `--explain`) |
+| Status / Statistics / Logs / Diagnostics tabs | Full `MonitorView` from MonitorAPI |
+| **Explain** | Human-readable runbook for current diagnosis |
+| **Preflight** | Dependency and config checks |
+| **Adapters** | Lists registered VPN adapters |
+| **Run check** | Invokes `MonitorEngine.run_check()` |
+
+## macOS menu bar
+
+| UI element | Behavior |
+|------------|----------|
+| Traffic-light badge | From `traffic_light` in state.json |
 | **Stale banner** | Orange warning if `timestamp` older than 12 min |
-| **Schema v2** | Header label from `schema_version` |
-| **Explain** | Terminal → `tunnel-check --explain` |
-| **Preflight** | Terminal → `tunnel-check --preflight` |
+| Statistics / Logs / Diagnostics | Disclosure groups |
+| **Explain / Preflight / Adapters** | Shell to `uvpn` CLI; results in sheet |
+| **Run check** | Invokes `uvpn check` |
 
 ## Stale detection
 
@@ -24,6 +33,9 @@ flowchart TD
 
 ## Related
 
-- [Tunnel Monitor App](Tunnel-Monitor-App)
+- [Linux GUI](Linux-GUI)
+- [macOS GUI](macOS-GUI)
 - [Diagnoses and Alerts](Diagnoses-and-Alerts)
-- [Releases](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/RELEASES.md)
+- [Releases](Releases)
+
+Legacy bash popover features: see [Tunnel Monitor App](Tunnel-Monitor-App) under Legacy section.

@@ -13,7 +13,7 @@
 git clone https://github.com/roto31/Tunnel-Monitor---Universal.git
 cd Tunnel-Monitor---Universal
 python3 -m venv .venv
-source .venv/bin/activate   # Windows: N/A (out of scope)
+source .venv/bin/activate
 pip install -e ".[dev]"
 sudo ln -sf "$(pwd)/scripts/uvpn" /usr/local/bin/uvpn
 ```
@@ -36,7 +36,7 @@ Minimal example (generic — works with any routed P2P VPN):
 }
 ```
 
-Set `vpn_type` to match your stack: `openvpn`, `wireguard`, `ipsec`, `cisco_anyconnect`.
+Set `vpn_type` to match your stack: `openvpn`, `wireguard`, `ipsec`, `cisco_anyconnect`, `fortinet`, `globalprotect`, `pulse`.
 
 ## First run
 
@@ -45,7 +45,13 @@ uvpn preflight
 uvpn check
 uvpn status
 uvpn explain
+uvpn adapters
 ```
+
+## Periodic monitoring
+
+- Linux: [Scheduling](Scheduling) — systemd timer
+- macOS: [Scheduling](Scheduling) — LaunchAgent
 
 ## Choose an interface
 
@@ -59,4 +65,5 @@ uvpn explain
 ## Next steps
 
 - Platform guides: [Linux Install](Linux-Install), [macOS Install](macOS-Install)
-- VPN-specific: [OpenVPN](OpenVPN), [WireGuard](WireGuard), [IPsec IKEv2](IPsec-IKEv2), [Cisco AnyConnect](Cisco-AnyConnect)
+- Enterprise: [Fortinet](Fortinet-FortiClient), [GlobalProtect](Palo-Alto-GlobalProtect), [Pulse](Pulse-Ivanti)
+- Open source: [OpenVPN](OpenVPN), [WireGuard](WireGuard), [IPsec IKEv2](IPsec-IKEv2), [Cisco AnyConnect](Cisco-AnyConnect)

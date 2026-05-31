@@ -3,13 +3,20 @@
 Swift menu bar app reading `~/.config/uvpn/state.json`.
 
 ```bash
-cd apps/macos/UniversalVPNMonitor
+cd src/gui-macos/UniversalVPNMonitor
 swift build -c release
 .build/release/UniversalVPNMonitor
 ```
 
-Run `uvpn check` periodically (manual or launchd).
+## Features (v1.0)
 
-See [docs/interfaces/macos-gui.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/interfaces/macos-gui.md) and [macOS Install](macOS-Install).
+- Traffic-light status badge
+- Stale-state banner (>12 min since last check)
+- Statistics, logs, diagnostics disclosure groups
+- **Refresh**, **Run check**, **Explain**, **Preflight**, **Adapters**
+
+Periodic checks: [Scheduling](Scheduling) or manual `uvpn check`.
+
+See [docs/platform-macos/gui-setup.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/platform-macos/gui-setup.md) and [macOS Install](macOS-Install).
 
 **Not** the legacy `Tunnel Monitor.app` under `legacy/Public/mac/`.

@@ -1,6 +1,6 @@
 # macOS install
 
-[docs/platforms/macos/install.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/platforms/macos/install.md)
+Full guide: [docs/platform-macos/installation.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/platform-macos/installation.md)
 
 ## Quick install
 
@@ -15,10 +15,18 @@ uvpn init-config
 ## Menu bar app
 
 ```bash
-cd apps/macos/UniversalVPNMonitor && swift build -c release
+cd src/gui-macos/UniversalVPNMonitor && swift build -c release
 ```
 
 See [macOS GUI](macOS-GUI).
+
+## LaunchAgent (periodic checks)
+
+```bash
+bash src/deploy/macos/install-launchagent.sh
+```
+
+See [Scheduling](Scheduling).
 
 ## Cisco AnyConnect
 

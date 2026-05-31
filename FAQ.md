@@ -6,11 +6,17 @@ Platform-agnostic P2P VPN monitoring — not the legacy bash UniFi monitor under
 
 ## Which VPNs are fully supported?
 
-OpenVPN, WireGuard, IPsec/IKEv2, Cisco AnyConnect (cited vendor CLIs). Fortinet, GlobalProtect, Pulse use **heuristic** adapters — validate on your host.
+**Production (v1.0):** OpenVPN, WireGuard, IPsec/IKEv2, Cisco AnyConnect, Fortinet FortiClient, GlobalProtect, Pulse/Ivanti (fixture-validated against vendor docs).
+
+Use `generic` for reachability-only when no vendor CLI is present.
+
+## Is 0.2.0 a production release?
+
+No. **0.2.0** was a development pre-release. **1.0.0** is the first production gate.
 
 ## Do all interfaces have the same features?
 
-Yes: status, statistics, logs, diagnostics via **MonitorAPI**.
+Yes: status, statistics, logs, diagnostics, explain, preflight, adapters via **MonitorAPI** (CLI, TUI, Linux GTK, macOS menu bar).
 
 ## WireGuard RFC?
 
@@ -23,3 +29,7 @@ Use `bash scripts/uvpn-tui` or CLI.
 ## macOS menu bar empty?
 
 Run `uvpn check` first to create `~/.config/uvpn/state.json`.
+
+## Stale state banner?
+
+macOS GUI shows orange warning when `state.json` timestamp is older than 12 minutes. Run `uvpn check` or install [Scheduling](Scheduling).

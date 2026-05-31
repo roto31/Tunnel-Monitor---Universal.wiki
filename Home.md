@@ -4,7 +4,9 @@
 
 One Python engine. Four interfaces with equivalent capabilities: **CLI**, **universal terminal (TUI)**, **Linux GTK GUI**, **macOS Swift GUI**.
 
-Supported adapters (v0.1): **OpenVPN**, **WireGuard**, **IPsec/IKEv2**, **Cisco AnyConnect**, plus **generic** reachability for any routed P2P VPN.
+**Current release:** **1.0.0** (`uvpn-v1.0.0`) — first production gate. Version 0.2.0 was a development pre-release.
+
+Supported adapters: **OpenVPN**, **WireGuard**, **IPsec/IKEv2**, **Cisco AnyConnect**, **Fortinet FortiClient**, **Palo Alto GlobalProtect**, **Pulse/Ivanti**, plus **generic** reachability.
 
 ---
 
@@ -23,6 +25,7 @@ Supported adapters (v0.1): **OpenVPN**, **WireGuard**, **IPsec/IKEv2**, **Cisco 
 | Universal terminal | [Universal Terminal TUI](Universal-Terminal-TUI) |
 | Linux GUI | [Linux GUI](Linux-GUI) |
 | macOS GUI | [macOS GUI](macOS-GUI) |
+| Operator UX | [GUI Operator Features](GUI-Operator-Features) |
 
 ## VPN setup guides
 
@@ -30,11 +33,15 @@ Supported adapters (v0.1): **OpenVPN**, **WireGuard**, **IPsec/IKEv2**, **Cisco 
 - [WireGuard](WireGuard)
 - [IPsec IKEv2](IPsec-IKEv2)
 - [Cisco AnyConnect](Cisco-AnyConnect)
+- [Fortinet FortiClient](Fortinet-FortiClient)
+- [Palo Alto GlobalProtect](Palo-Alto-GlobalProtect)
+- [Pulse / Ivanti](Pulse-Ivanti)
 
 ## Platform install
 
 - [Linux install](Linux-Install)
 - [macOS install](macOS-Install)
+- [Scheduling (systemd / LaunchAgent)](Scheduling)
 
 ## Releases
 
