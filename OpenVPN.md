@@ -1,53 +1,24 @@
 # OpenVPN
 
-**Full guide:** [docs/vpn-solutions/openvpn.md](https://github.com/roto1231/XCode Projects/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/openvpn.md)
+**Full guide (repo):** [openvpn.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/openvpn.md)
 
 **vpn_type:** `openvpn`
 
-## Vendor documentation index
+Incorporated material: OpenVPN management interface specification (reworded).
 
-| Section | URL |
-|---------|-----|
-| Management interface | https://openvpn.net/community-docs/management-interface.html |
-| Protocol | https://openvpn.net/community-docs/openvpn-protocol--overview.html |
-
----
-
-## Diagrams (vendor + uvpn)
+## Diagrams
 
 ```mermaid
 flowchart TB
     uvpn -->|TCP state| MGMT[management socket]
     MGMT --> OpenVPN
-    uvpn --> Probes[ICMP probes]
+    uvpn --> Probes
 ```
 
-```mermaid
-stateDiagram-v2
-    CONNECTING --> CONNECTED
-    CONNECTED --> RECONNECTING
-    RECONNECTING --> CONNECTED
-```
+## Summary
 
----
-
-## 1–9 Vendor sections
-
-See repo guide: overview, install (`management` socket), CLI (`state`/`status`), lifecycle, monitoring, auth, logs, exit codes, troubleshooting.
-
-## uvpn configuration
+Management socket commands (`state`, `status`, `log`). State machine: CONNECTING → CONNECTED → RECONNECTING. Enable `management 127.0.0.1:7505` in profile.
 
 ```json
-{
-  "vpn_type": "openvpn",
-  "openvpn_management": "127.0.0.1:7505",
-  "remote_lan_ip": "10.8.0.1",
-  "remote_wan_ip": "203.0.113.1"
-}
-```
-
-## uvpn verify
-
-```bash
-uvpn preflight && uvpn check && uvpn explain
+{ "vpn_type": "openvpn", "openvpn_management": "127.0.0.1:7505", "remote_lan_ip": "10.8.0.1" }
 ```

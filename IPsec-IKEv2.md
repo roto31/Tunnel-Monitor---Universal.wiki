@@ -1,46 +1,23 @@
 # IPsec IKEv2
 
-**Full guide:** [docs/vpn-solutions/ipsec-ikev2.md](https://github.com/roto1231/XCode Projects/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/ipsec-ikev2.md)
+**Full guide (repo):** [ipsec-ikev2.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/vpn-solutions/ipsec-ikev2.md)
 
 **vpn_type:** `ipsec` or `ikev2`
 
-## Vendor documentation index
+Incorporated material: strongSwan swanctl reference + RFC 7296/4301 context (reworded).
 
-| Section | URL |
-|---------|-----|
-| swanctl | https://docs.strongswan.org/docs/latest/swanctl/swanctl.html |
-| RFC 7296 (IKEv2) | https://www.rfc-editor.org/rfc/rfc7296 |
-
----
-
-## Diagrams (vendor + uvpn)
+## Diagrams
 
 ```mermaid
 flowchart LR
     swanctl --> charon
-    charon <-->|IKE_SA / CHILD_SA| Peer
-    uvpn -->|list-sas| swanctl
+    charon <-->|CHILD_SA| Peer
 ```
 
----
+## Summary
 
-## 1–9 Vendor sections
-
-See repo guide: strongSwan `swanctl --list-sas`, legacy `ipsec statusall`, IKE vs CHILD SA.
-
-## uvpn configuration
+Monitor with `swanctl --list-sas`. IKE up without CHILD SA or without working routes still fails probes.
 
 ```json
-{
-  "vpn_type": "ikev2",
-  "ipsec_tool": "swanctl",
-  "remote_lan_ip": "192.168.1.1",
-  "remote_wan_ip": "198.51.100.1"
-}
-```
-
-## uvpn verify
-
-```bash
-swanctl --list-sas && uvpn check
+{ "vpn_type": "ipsec", "ipsec_tool": "swanctl", "remote_lan_ip": "192.168.1.1" }
 ```

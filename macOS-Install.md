@@ -30,6 +30,4 @@ See [Scheduling](Scheduling).
 
 ## Cisco AnyConnect
 
-Set `vpn_type` to `cisco_anyconnect` and `cisco_vpn_binary` to Secure Client path.
-
-Source: [Cisco Secure Client admin guide](https://www.cisco.com/c/en/us/td/docs/security/vpn_client/anyconnect/Cisco-Secure-Client-5/admin/guide/b-cisco-secure-client-admin-guide-5-0/customize-localize-anyconnect.html)
+Set `vpn_type` to `cisco_anyconnect` and `cisco_vpn_binary` to the Secure Client path. See [Cisco AnyConnect](Cisco-AnyConnect) incorporated guide.

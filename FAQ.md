@@ -20,7 +20,7 @@ Yes: status, statistics, logs, diagnostics, explain, preflight, adapters via **M
 
 ## WireGuard RFC?
 
-WireGuard protocol: https://www.wireguard.com/protocol/ (not RFC 7539).
+WireGuard protocol specification (not RFC 7539, which defines ChaCha20-Poly1305).
 
 ## No GUI on Linux server?
 

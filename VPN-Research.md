@@ -1,30 +1,29 @@
 # VPN platform research
 
-**Full document:** [docs/architecture/research-vpn-platforms.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/architecture/research-vpn-platforms.md)
+**Full synthesis (repo):** [research-vpn-platforms.md](https://github.com/roto1231/Tunnel-Monitor---Universal/blob/main/docs/architecture/research-vpn-platforms.md)
 
-**Per-platform vendor guides (uniform layout):** [docs/vpn-solutions/](https://github.com/roto31/Tunnel-Monitor---Universal/tree/main/docs/vpn-solutions)
+**Per-platform incorporated guides:** [docs/vpn-solutions/](https://github.com/roto1231/Tunnel-Monitor---Universal/tree/main/docs/vpn-solutions)
 
-## Standards
+No external vendor URLs. Monitoring-applicable product text lives in platform guides (reworded).
+
+## Standards (text references)
 
 | Protocol | Reference |
 |----------|-----------|
-| IKEv2 | [RFC 7296](https://www.rfc-editor.org/rfc/rfc7296) |
-| IPsec | [RFC 4301](https://www.rfc-editor.org/rfc/rfc4301) |
-| WireGuard | [wireguard.com/protocol](https://www.wireguard.com/protocol/) |
-| OpenVPN | [OpenVPN protocol overview](https://openvpn.net/community-docs/openvpn-protocol--overview.html) |
+| IKEv2 | RFC 7296 |
+| IPsec | RFC 4301 |
+| WireGuard | WireGuard protocol specification |
 
 ## Production adapters (v1.0)
 
-| Product | Wiki | Vendor portal |
-|---------|------|---------------|
-| OpenVPN | [OpenVPN](OpenVPN) | openvpn.net |
-| WireGuard | [WireGuard](WireGuard) | wireguard.com |
-| IPsec/IKEv2 | [IPsec IKEv2](IPsec-IKEv2) | strongswan.org |
-| Cisco Secure Client | [Cisco AnyConnect](Cisco-AnyConnect) | cisco.com |
-| FortiClient | [Fortinet](Fortinet-FortiClient) | docs.fortinet.com |
-| GlobalProtect | [GlobalProtect](Palo-Alto-GlobalProtect) | docs.paloaltonetworks.com |
-| Pulse/Ivanti | [Pulse Ivanti](Pulse-Ivanti) | **help.ivanti.com/ps** (not pulsesecure.net) |
+| Product | Wiki | Repo guide |
+|---------|------|------------|
+| OpenVPN | [OpenVPN](OpenVPN) | openvpn.md |
+| WireGuard | [WireGuard](WireGuard) | wireguard.md |
+| IPsec/IKEv2 | [IPsec IKEv2](IPsec-IKEv2) | ipsec-ikev2.md |
+| Cisco Secure Client | [Cisco AnyConnect](Cisco-AnyConnect) | cisco-anyconnect.md |
+| FortiClient | [Fortinet](Fortinet-FortiClient) | fortinet-forticlient.md |
+| GlobalProtect | [GlobalProtect](Palo-Alto-GlobalProtect) | palo-alto-globalprotect.md |
+| Pulse/Ivanti | [Pulse Ivanti](Pulse-Ivanti) | pulse-ivanti.md |
 
-Fixture provenance: vendor documentation excerpts only.
-
-See [VPN Platform Diagrams](VPN-Platform-Diagrams) for Mermaid architecture and monitoring flows.
+See [VPN Platform Diagrams](VPN-Platform-Diagrams).
