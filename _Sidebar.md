@@ -18,6 +18,7 @@
 - [OpenVPN](OpenVPN)
 - [WireGuard](WireGuard)
 - [IPsec IKEv2](IPsec-IKEv2)
+- [Cisco AnyConnect](Cisco-AnyConnect)
 - [Fortinet FortiClient](Fortinet-FortiClient)
 - [Palo Alto GlobalProtect](Palo-Alto-GlobalProtect)
 - [Pulse Ivanti](Pulse-Ivanti)
