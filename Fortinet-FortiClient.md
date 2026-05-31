@@ -6,7 +6,7 @@
 
 ## Visual reference
 
-![FortiClient topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/fortinet-architecture.svg)
+![FortiClient topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/fortinet-architecture.png)
 
 ## Diagrams
 

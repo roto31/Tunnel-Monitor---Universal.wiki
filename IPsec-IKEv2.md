@@ -6,7 +6,7 @@
 
 ## Visual reference
 
-![strongSwan topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/ipsec-architecture.svg)
+![strongSwan topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/ipsec-architecture.png)
 
 ## Diagrams
 

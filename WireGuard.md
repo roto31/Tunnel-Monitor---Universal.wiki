@@ -6,7 +6,7 @@
 
 ## Visual reference
 
-![WireGuard topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/wireguard-architecture.svg)
+![WireGuard topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/wireguard-architecture.png)
 
 ## Diagrams
 

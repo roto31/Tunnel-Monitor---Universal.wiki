@@ -10,7 +10,7 @@ Product material below is reworded from Ivanti administration publications. Auth
 
 ## Visual reference
 
-![Ivanti ISAC topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/pulse-architecture.svg)
+![Ivanti ISAC topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/pulse-architecture.png)
 
 ---
 

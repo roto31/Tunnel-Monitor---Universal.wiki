@@ -6,7 +6,7 @@
 
 ## Visual reference
 
-![Secure Client topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/cisco-architecture.svg)
+![Secure Client topology](https://github.com/roto1231/Tunnel-Monitor---Universal/raw/main/docs/vpn-solutions/assets/cisco-architecture.png)
 
 ## Diagrams
 
