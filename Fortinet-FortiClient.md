@@ -12,6 +12,19 @@
 | Linux CLI 7.4.7 | https://docs.fortinet.com/document/forticlient/7.4.7/administration-guide/41299/forticlient-linux-cli-commands |
 | Windows CLI 7.4.7 | https://docs.fortinet.com/document/forticlient/7.4.7/administration-guide/95591/forticlient-windows-cli-commands |
 
+---
+
+## Diagrams (vendor + uvpn)
+
+```mermaid
+flowchart TD
+    forticlient vpn --> status
+    status --> uvpn[uvpn parser]
+    uvpn --> Probes[Universal probes]
+```
+
+---
+
 ## 1–9 Vendor sections
 
 See repo guide: `forticlient vpn status`, `FortiVPN.exe --cli --status`, connect/disconnect lifecycle.

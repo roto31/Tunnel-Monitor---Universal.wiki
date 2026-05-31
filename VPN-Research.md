@@ -26,3 +26,5 @@
 | Pulse/Ivanti | [Pulse Ivanti](Pulse-Ivanti) | **help.ivanti.com/ps** (not pulsesecure.net) |
 
 Fixture provenance: vendor documentation excerpts only.
+
+See [VPN Platform Diagrams](VPN-Platform-Diagrams) for Mermaid architecture and monitoring flows.

@@ -4,6 +4,7 @@
 - [Getting Started](Getting-Started)
 - [Architecture](Architecture)
 - [VPN Research](VPN-Research)
+- [VPN Platform Diagrams](VPN-Platform-Diagrams)
 - [Adapter Version Matrix](Adapter-Version-Matrix)
 - [Pulse CLI Contract](Pulse-CLI-Contract)
 - [CLI](CLI)

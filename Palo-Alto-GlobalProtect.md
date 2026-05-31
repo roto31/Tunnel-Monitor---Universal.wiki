@@ -11,6 +11,20 @@
 | GlobalProtect docs | https://docs.paloaltonetworks.com/globalprotect |
 | Linux CLI | https://docs.paloaltonetworks.com/globalprotect/user-guide/6-3/globalprotect-app-for-linux/use-the-globalprotect-app-for-linux |
 
+---
+
+## Diagrams (vendor + uvpn)
+
+```mermaid
+flowchart LR
+    GPApp[GlobalProtect app] --> Portal
+    Portal --> Gateway
+    uvpn -->|gpctl show status| GPApp
+    uvpn --> Probes[LAN probes]
+```
+
+---
+
 ## 1–9 Vendor sections
 
 See repo guide: `gpctl show status` (uvpn default), `globalprotect show --status` (Linux 6.x alternative).

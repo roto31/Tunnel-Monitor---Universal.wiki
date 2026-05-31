@@ -11,6 +11,19 @@
 | swanctl | https://docs.strongswan.org/docs/latest/swanctl/swanctl.html |
 | RFC 7296 (IKEv2) | https://www.rfc-editor.org/rfc/rfc7296 |
 
+---
+
+## Diagrams (vendor + uvpn)
+
+```mermaid
+flowchart LR
+    swanctl --> charon
+    charon <-->|IKE_SA / CHILD_SA| Peer
+    uvpn -->|list-sas| swanctl
+```
+
+---
+
 ## 1–9 Vendor sections
 
 See repo guide: strongSwan `swanctl --list-sas`, legacy `ipsec statusall`, IKE vs CHILD SA.

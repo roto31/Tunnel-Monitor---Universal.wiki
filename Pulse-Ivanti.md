@@ -20,6 +20,39 @@
 
 ---
 
+## Diagrams (vendor + uvpn)
+
+### Product architecture
+
+```mermaid
+flowchart LR
+    ISAC[Ivanti Secure Access Client] --> GW[Ivanti Connect Secure / Policy Secure]
+    GW --> LAN[Corporate LAN]
+```
+
+### Connection lifecycle
+
+```mermaid
+stateDiagram-v2
+    [*] --> Connecting
+    Connecting --> Connected: exit 0
+    Connecting --> Failed: exit 2
+    Connected --> Disconnected: signout
+    Disconnected --> [*]
+```
+
+### uvpn monitoring
+
+```mermaid
+flowchart LR
+    uvpn -->|pulselauncher status| CLI
+    uvpn -->|ping| Probes
+    CLI --> Diagnosis
+    Probes --> Diagnosis
+```
+
+---
+
 ## 1. Product overview
 
 Ivanti Secure Access Client (formerly Pulse Secure) — desktop VPN to Connect Secure / Policy Secure gateways.

@@ -15,7 +15,8 @@ Supported adapters: **OpenVPN**, **WireGuard**, **IPsec/IKEv2**, **Cisco AnyConn
 1. [Getting Started](Getting-Started)
 2. [Architecture](Architecture)
 3. [VPN platform research (cited)](VPN-Research)
-4. [Troubleshooting](Troubleshooting)
+4. [VPN platform diagrams](VPN-Platform-Diagrams)
+5. [Troubleshooting](Troubleshooting)
 
 ## Interfaces
 

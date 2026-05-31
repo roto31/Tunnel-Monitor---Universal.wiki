@@ -10,6 +10,19 @@
 |---------|-----|
 | Secure Client 5 admin guide | https://www.cisco.com/c/en/us/td/docs/security/vpn_client/anyconnect/Cisco-Secure-Client-5/admin/guide/b-cisco-secure-client-admin-guide-5-0/customize-localize-anyconnect.html |
 
+---
+
+## Diagrams (vendor + uvpn)
+
+```mermaid
+flowchart LR
+    SecureClient -->|SSL VPN| Headend
+    uvpn -->|vpn state| SecureClient
+    uvpn --> Probes[LAN/WAN probes]
+```
+
+---
+
 ## 1–9 Vendor sections
 
 See repo guide: `vpn state`, `vpn stats`, client-only scope (not ASA site-to-site).

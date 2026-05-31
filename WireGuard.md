@@ -11,6 +11,19 @@
 | Protocol | https://www.wireguard.com/protocol/ |
 | wg(8) | https://manpages.debian.org/bookworm/wireguard-tools/wg.8.en.html |
 
+---
+
+## Diagrams (vendor + uvpn)
+
+```mermaid
+flowchart LR
+    wg0 -->|UDP| Peer[Remote peer]
+    uvpn -->|wg show dump| wg0
+    uvpn --> Probes[LAN ping]
+```
+
+---
+
 ## 1–9 Vendor sections
 
 See repo guide: `wg show dump`, handshake age, interface setup via `wg-quick`.

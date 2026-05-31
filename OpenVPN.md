@@ -11,6 +11,26 @@
 | Management interface | https://openvpn.net/community-docs/management-interface.html |
 | Protocol | https://openvpn.net/community-docs/openvpn-protocol--overview.html |
 
+---
+
+## Diagrams (vendor + uvpn)
+
+```mermaid
+flowchart TB
+    uvpn -->|TCP state| MGMT[management socket]
+    MGMT --> OpenVPN
+    uvpn --> Probes[ICMP probes]
+```
+
+```mermaid
+stateDiagram-v2
+    CONNECTING --> CONNECTED
+    CONNECTED --> RECONNECTING
+    RECONNECTING --> CONNECTED
+```
+
+---
+
 ## 1–9 Vendor sections
 
 See repo guide: overview, install (`management` socket), CLI (`state`/`status`), lifecycle, monitoring, auth, logs, exit codes, troubleshooting.
