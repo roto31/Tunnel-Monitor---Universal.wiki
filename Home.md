@@ -1,42 +1,47 @@
-# Tunnel Monitor — Universal Wiki
+# Universal VPN Monitor Wiki
 
-Portable **site-to-site VPN health monitoring** with a shared bash engine (`tunnel-monitor-core` v2) and platform **adapters**.
+**uvpn** — platform-agnostic point-to-point VPN monitoring for **Linux** and **macOS**.
 
-## What it does
+One Python engine. Four interfaces with equivalent capabilities: **CLI**, **universal terminal (TUI)**, **Linux GTK GUI**, **macOS Swift GUI**.
 
-- Pings the remote LAN over the VPN every 5 minutes (gateway + optional LAN client).
-- Distinguishes tunnel down vs remote internet down vs DDNS drift vs local internet outage.
-- Sends SMTP alerts after a configurable failure threshold (~15 minutes default).
-- **Dedupes** duplicate emails when gateway and LAN client both see the same outage.
-- macOS: banner notifications, menu bar app, SwiftBar plugin.
+Supported adapters (v0.1): **OpenVPN**, **WireGuard**, **IPsec/IKEv2**, **Cisco AnyConnect**, plus **generic** reachability for any routed P2P VPN.
 
-## Repository layout
+---
 
-| Path | Role |
-|------|------|
-| [`vendor/core`](https://github.com/roto31/Tunnel-Monitor---Universal/tree/main/vendor/core) | Shared engine (diagnosis, state machine, dedup) |
-| [`adapters/`](https://github.com/roto31/Tunnel-Monitor---Universal/tree/main/adapters) | UniFi gateway, generic Linux gateway, LAN client manifests |
-| [`Public/mac`](https://github.com/roto31/Tunnel-Monitor---Universal/tree/main/Public/mac) | macOS LaunchDaemon + Tunnel Monitor.app |
-| [`Public/linux`](https://github.com/roto31/Tunnel-Monitor---Universal/tree/main/Public/linux) | Linux systemd LAN client |
-| [`Public/unifi`](https://github.com/roto31/Tunnel-Monitor---Universal/tree/main/Public/unifi) | UniFi gateway monitor (+ optional WAN Guard) |
+## Start here
 
-## Quick links
+1. [Getting Started](Getting-Started)
+2. [Architecture](Architecture)
+3. [VPN platform research (cited)](VPN-Research)
+4. [Troubleshooting](Troubleshooting)
 
-- [Getting Started](Getting-Started)
-- [Architecture](Architecture)
-- [Signal flow (Mermaid)](Signal-Flow-and-Architecture)
-- [VPN platform compatibility](VPN-Platform-Compatibility)
-- [VPN setup guides](VPN-Setup-Guides)
-- [Core Engine](Core-Engine)
-- [Configuration](Configuration)
-- [Tunnel Monitor App](Tunnel-Monitor-App)
-- [GUI operator features (v2.0.1)](GUI-Operator-Features)
+## Interfaces
+
+| Interface | Wiki page |
+|-----------|-----------|
+| CLI | [CLI](CLI) |
+| Universal terminal | [Universal Terminal TUI](Universal-Terminal-TUI) |
+| Linux GUI | [Linux GUI](Linux-GUI) |
+| macOS GUI | [macOS GUI](macOS-GUI) |
+
+## VPN setup guides
+
+- [OpenVPN](OpenVPN)
+- [WireGuard](WireGuard)
+- [IPsec IKEv2](IPsec-IKEv2)
+- [Cisco AnyConnect](Cisco-AnyConnect)
+
+## Platform install
+
+- [Linux install](Linux-Install)
+- [macOS install](macOS-Install)
+
+## Releases
+
 - [Releases](Releases)
-- [Diagnoses and Alerts](Diagnoses-and-Alerts)
-- [Troubleshooting](Troubleshooting)
 
-## Version
+---
 
-- **Core:** 2.0.0 (`vendor/core/VERSION`)
-- **macOS artifact:** 2.0.1 — [Releases](Releases)
-- **Consumer:** [`bundle-manifest.json`](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/bundle-manifest.json)
+## Legacy bash monitor
+
+The archived UniFi/site-specific stack lives under [Legacy Overview](Legacy-Overview). **Do not use for new Universal deployments.**

@@ -1,35 +1,27 @@
 **[Home](Home)**
 
-### Universal product (uvpn)
-- [Universal VPN Monitor](Universal-Product-uvpn)
-- [Architecture (repo)](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/universal-vpn-monitor/docs/architecture.md)
-- [VPN research (cited)](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/universal-vpn-monitor/docs/research/vpn-platforms.md)
-
-### Legacy bash monitor
+### Universal (uvpn)
 - [Getting Started](Getting-Started)
 - [Architecture](Architecture)
-- [Signal Flow (diagrams)](Signal-Flow-and-Architecture)
-- [Core Engine](Core-Engine)
+- [VPN Research](VPN-Research)
+- [CLI](CLI)
+- [Universal Terminal TUI](Universal-Terminal-TUI)
+- [Linux GUI](Linux-GUI)
+- [macOS GUI](macOS-GUI)
+- [Linux Install](Linux-Install)
+- [macOS Install](macOS-Install)
+- [OpenVPN](OpenVPN)
+- [WireGuard](WireGuard)
+- [IPsec IKEv2](IPsec-IKEv2)
+- [Cisco AnyConnect](Cisco-AnyConnect)
+- [Troubleshooting](Troubleshooting)
+- [Releases](Releases)
 
-### VPN platforms
-- [Compatibility matrix](VPN-Platform-Compatibility)
-- [Setup guides index](VPN-Setup-Guides)
-- [Enterprise VPN](Enterprise-VPN-Setup)
-- [Cloud VPN](Cloud-VPN-Setup)
-- [Open-source VPN](Open-Source-VPN-Setup)
-- [Information gaps](Information-Gaps)
-
-### Deploy
+### Legacy (bash)
+- [Legacy Overview](Legacy-Overview)
+- [Legacy Architecture](Architecture-Legacy)
+- [Legacy Getting Started](Getting-Started-Legacy)
 - [UniFi Gateway](UniFi-Gateway)
-- [Generic Linux Gateway](Generic-Linux-Gateway)
 - [Mac LAN Client](Mac-LAN-Client)
 - [Linux LAN Client](Linux-LAN-Client)
-- [Tunnel Monitor App](Tunnel-Monitor-App)
-
-### Operate
-- [Configuration](Configuration)
-- [Diagnoses and Alerts](Diagnoses-and-Alerts)
-- [GUI operator features](GUI-Operator-Features)
-- [Releases](Releases)
-- [WAN Guard](WAN-Guard)
-- [Troubleshooting](Troubleshooting)
+- [Legacy Releases](Releases-Legacy)

@@ -1,65 +1,62 @@
 # Getting Started
 
-## Recommended deployment order
-
-1. Establish site-to-site VPN (IPsec or OpenVPN).
-2. Install **gateway monitor** on local hub.
-3. Install **LAN client** on a Mac (or Linux box) on the same site.
-4. Optional: **WAN Guard** if dual-WAN + remote dials your DDNS.
-5. Verify with `tunnel-check`.
-
 ## Prerequisites
 
-### Both sites
+- **Python 3.11+**
+- **Linux** or **macOS** (deployment scope)
+- `ping` and `dig` in PATH
+- VPN client tools for your adapter (see VPN guides)
 
-- Remote LAN gateway IP reachable over tunnel (`REMOTE_LAN_IP`).
-- Remote public IP or DDNS for drift detection.
-
-### Gateway
-
-- Linux + systemd (UniFi UDM/UDR/UDR7, or generic Linux router).
-- SSH root access (UniFi default).
-- SMTP on port 587 with app-specific password.
-
-### Mac LAN client
-
-- macOS 12+, `jq` (Homebrew), optional SwiftBar.
-- SSH key from Mac → local gateway for dedup.
-
-## Install commands
-
-**UniFi gateway** — copy `adapters/unifi-gateway/` or `Public/unifi/` to the router:
+## Install
 
 ```bash
-scp -r adapters/unifi-gateway/ root@GATEWAY_LAN:/root/tunnel-monitor-src
-ssh root@GATEWAY_LAN 'cd /root/tunnel-monitor-src && bash install.sh'
-nano /data/tunnel-monitor/config.env
-tunnel-check --test-email
+git clone https://github.com/roto31/Tunnel-Monitor---Universal.git
+cd Tunnel-Monitor---Universal
+python3 -m venv .venv
+source .venv/bin/activate   # Windows: N/A (out of scope)
+pip install -e ".[dev]"
+sudo ln -sf "$(pwd)/scripts/uvpn" /usr/local/bin/uvpn
 ```
 
-**Mac LAN client:**
+## Configure
 
 ```bash
-cd Public/mac
-sudo bash install.sh
-sudo nano /opt/tunnel-monitor/config.env
-tunnel-check --test-email
-tunnel-check --ssh-test
+uvpn init-config
+${EDITOR:-nano} ~/.config/uvpn/config.json
 ```
 
-**Generic Linux gateway:**
+Minimal example (generic — works with any routed P2P VPN):
+
+```json
+{
+  "vpn_type": "generic",
+  "remote_lan_ip": "192.168.10.1",
+  "remote_wan_ip": "203.0.113.10",
+  "remote_ddns": "remote.example.com"
+}
+```
+
+Set `vpn_type` to match your stack: `openvpn`, `wireguard`, `ipsec`, `cisco_anyconnect`.
+
+## First run
 
 ```bash
-cd adapters/generic-linux-gateway
-sudo bash install.sh
+uvpn preflight
+uvpn check
+uvpn status
+uvpn explain
 ```
 
-## Placeholders
+## Choose an interface
 
-Every `REPLACE_WITH_*` value is documented in [Configuration](Configuration) and [`Public/PLACEHOLDERS.md`](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/Public/PLACEHOLDERS.md).
+| Use case | Interface |
+|----------|-----------|
+| Automation, scripts | [CLI](CLI) |
+| SSH, routers, no GUI | [Universal Terminal TUI](Universal-Terminal-TUI) |
+| Linux desktop | [Linux GUI](Linux-GUI) |
+| macOS menu bar | [macOS GUI](macOS-GUI) |
 
 ## Next steps
 
-- [Architecture](Architecture) — how dedup works
-- [Diagnoses and Alerts](Diagnoses-and-Alerts) — runbook by diagnosis code
-- [Tunnel Monitor App](Tunnel-Monitor-App) — menu bar GUI
+- Platform guides: [Linux Install](Linux-Install), [macOS Install](macOS-Install)
+- VPN-specific: [OpenVPN](OpenVPN), [WireGuard](WireGuard), [IPsec IKEv2](IPsec-IKEv2), [Cisco AnyConnect](Cisco-AnyConnect)

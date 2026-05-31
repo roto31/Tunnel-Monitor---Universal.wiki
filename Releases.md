@@ -1,32 +1,17 @@
 # Releases
 
-Download macOS builds: **https://github.com/roto31/Tunnel-Monitor---Universal/releases**
+## uvpn (Universal product)
 
-Full page: [RELEASES.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/RELEASES.md)
+| Version | Tag | Notes |
+|---------|-----|-------|
+| 0.1.0 | `uvpn-v0.1.0` | Python engine, 4 adapters, CLI/TUI/GTK/Swift |
 
-## Current: v2.0.1
+Install from source — see [Getting Started](Getting-Started).
 
-| File | Use |
-|------|-----|
-| `Tunnel-Monitor-2.0.1.pkg` | App + launchd + core v2 |
-| `Tunnel-Monitor-2.0.1-macOS.app.zip` | App only |
+[GitHub Releases](https://github.com/roto31/Tunnel-Monitor---Universal/releases)
 
-### GUI highlights (2.0.1)
+## Legacy bash macOS
 
-- Diagnosis runbooks in popover (*Technical detail*)
-- Stale `state.json` banner
-- **Explain** / **Preflight** actions
-- `tunnel-check --explain` / `--preflight` CLI
+Pre-uvpn `.pkg` / `.app.zip`: [Releases Legacy](Releases-Legacy)
 
-## Previous: v2.0.0
-
-First Universal release — core v2, `gateway_dedup`, no GUI runbooks.
-
-## Version matrix
-
-| Tag | Core | GUI |
-|-----|------|-----|
-| v2.0.1 | 2.0.0 | Runbooks, stale banner, Explain/Preflight |
-| v2.0.0 | 2.0.0 | gateway_dedup, Liquid Glass |
-
-Changelog: [CHANGELOG.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/CHANGELOG.md)
+Tags `v2.0.x` build from `legacy/Public/`.
