@@ -5,7 +5,25 @@
 # IPsec / IKEv2
 
 <!-- quip -->
-> 💬 **sam_is_the_noc:** Phase one, phase two. Nobody rushes this one.
+> ☕ **Chapter 13 of 18: No proposal chosen**
+>
+> *Sam had been quiet for too long. He decided to explain something.*
+>
+> 📱 *Sam, by text:* Phase one, you agree to talk. Phase two, you agree on what happens next.
+>
+> **Maya:** And if nobody agrees?
+>
+> 📱 *Sam, by text:* No proposal chosen. Story of my year.
+>
+> *Maya stopped smiling and started thinking, which was worse for him.*
+>
+> **Maya:** Has anyone made you one lately?
+>
+> 📱 *Sam, by text:* ...Check your logs.
+>
+> *Somewhere in the room, a chair creaked.*
+>
+> [← Previous](Architecture) · *The scene continues down this page.*
 <!-- /quip -->
 
 **vpn_type:** `ipsec` or `ikev2`  
@@ -147,7 +165,9 @@ When only `starter` + `ipsec.conf` exist, set `"ipsec_tool": "ipsec"` in config 
 ---
 
 <!-- quip -->
-> 💬 **sam_is_the_noc:** Negotiate, agree, rekey, repeat.
+> ☕ 📱 *Sam, by text:* Negotiate, agree, rekey, repeat.
+>
+> **Maya:** Repeat is my favorite part.
 <!-- /quip -->
 
 ## 4. Connection lifecycle
@@ -180,7 +200,9 @@ Authentication methods include pre-shared keys, public key certificates, and EAP
 ---
 
 <!-- quip -->
-> 💬 **sam_is_the_noc:** Every proposal, including the rejected ones. Ouch.
+> ☕ 📱 *Sam, by text:* The log keeps every proposal, including the rejected ones.
+>
+> **Maya:** I only need one to go through.
 <!-- /quip -->
 
 ## 7. Logging and diagnostics
@@ -201,7 +223,15 @@ swanctl returns error when daemon stopped or VICI socket missing—map to VPN_DA
 ---
 
 <!-- quip -->
-> 💬 **sam_is_the_noc:** No proposal chosen. Story of my year.
+> ☕ 📱 *Sam, by text:* If they cannot agree, compare what each side offered.
+>
+> **Maya:** I offered a chair. What are you offering?
+>
+> 📱 *Sam, by text:* Attention.
+>
+> **Maya:** Go on.
+>
+> [← Previous](Architecture) · **[Next chapter →](Scheduling)**
 <!-- /quip -->
 
 ## 9. Product troubleshooting

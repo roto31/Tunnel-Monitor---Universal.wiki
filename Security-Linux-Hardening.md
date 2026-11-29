@@ -5,7 +5,21 @@
 # Linux host hardening — uvpn-statusd
 
 <!-- quip -->
-> 🔒 *Jordan read this twice. Least privilege: ask only for what you need.*
+> 🔒 **Under the covers: Jordan**
+>
+> *Excusing himself, chapter 12*
+>
+> 💭 *If I stand up now, carry the laptop. A laptop is a perfectly normal thing to take to a restroom.*
+>
+> 💭 *She said all the layers. She was looking at me on "all." Or at the napkins.*
+>
+> 💭 *I do get hints. I get them nine minutes late. Nine minutes ago her sleeve brushed my arm. Oh no. It is now.*
+>
+> 💭 *Least privilege. Ask only for what you need. I would not know where to stop.*
+>
+> 💭 *Water. Collar. Think about certificate expiry. Certificates are very calming. Mostly.*
+>
+> [← Previous](Security-macOS-Hardening) · **[Next →](Security-NIST-Architecture)**
 <!-- /quip -->
 
 ## Users and permissions

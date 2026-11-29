@@ -5,7 +5,25 @@
 # OpenVPN
 
 <!-- quip -->
-> 💬 **sam_is_the_noc:** Open. My calendar since the paperwork cleared.
+> ☕ **Chapter 15 of 18: Open Sundays**
+>
+> **Alex:** Sam, you should add Sundays too.
+>
+> 📱 *Sam, by text:* I do not need to add anything. My Sundays are open.
+>
+> **Maya:** All of them?
+>
+> 📱 *Sam, by text:* Every one since the paperwork cleared.
+>
+> *Nobody at the table made a joke. Maya read it twice.*
+>
+> **Maya:** That is a lot of open, Sam.
+>
+> 📱 *Sam, by text:* Do not be nice to me. I will not know where to look.
+>
+> *She had begun to suspect he knew exactly where to look.*
+>
+> [← Previous](Scheduling) · *The scene continues down this page.*
 <!-- /quip -->
 
 **vpn_type:** `openvpn`  
@@ -159,7 +177,9 @@ Bind management to loopback (`127.0.0.1`) or a Unix socket; the protocol is clea
 ---
 
 <!-- quip -->
-> 💬 **sam_is_the_noc:** I remember the honeymoon phase.
+> ☕ 📱 *Sam, by text:* I remember how it goes. Great first connection. Then maintenance.
+>
+> **Maya:** Some of us enjoy maintenance.
 <!-- /quip -->
 
 ## 4. Connection lifecycle
@@ -185,7 +205,9 @@ Authentication stacks (certificates, username/password, MFA plugins) are configu
 ---
 
 <!-- quip -->
-> 💬 **sam_is_the_noc:** Receipts.
+> ☕ 📱 *Sam, by text:* The log is where you find out when it stopped.
+>
+> **Maya:** Or that it only paused.
 <!-- /quip -->
 
 ## 7. Logging and diagnostics
@@ -201,7 +223,13 @@ Process exit codes reflect daemon shutdown or fatal errors—not minute-to-minut
 ---
 
 <!-- quip -->
-> 💬 **sam_is_the_noc:** This is where we talk about our problems.
+> ☕ 📱 *Sam, by text:* When it drops, you talk about it or you do not.
+>
+> **Maya:** We talk. Preferably close up.
+>
+> 📱 *Sam, by text:* Noted. From a safe distance.
+>
+> [← Previous](Scheduling) · **[Next chapter →](UniFi-Gateway)**
 <!-- /quip -->
 
 ## 9. Product troubleshooting

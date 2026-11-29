@@ -1,7 +1,7 @@
 # UniFi Gateway
 
 <!-- quip -->
-> ☕ **Chapter 10 of 12: Two tables over**
+> ☕ **Chapter 16 of 18: Two tables over**
 >
 > *Maya sent a message and watched a man two tables over laugh at his phone.*
 >
@@ -13,7 +13,7 @@
 >
 > **Sam:** ...I was in the area. I like to watch things stay up.
 >
-> **Maya:** There's a chair here.
+> **Maya:** No proposal chosen, you said. Here's one. There's a chair here.
 >
 > **Sam:** I'm comfortable where I am.
 >
@@ -27,7 +27,7 @@
 >
 > <img src="images/story/sam-up.svg" width="360" alt="Sam&#x27;s Tunnel Monitor showing UP and healthy">
 >
-> [← Previous](Scheduling) · **[Next chapter →](Troubleshooting-Universal)**
+> [← Previous](OpenVPN) · **[Next chapter →](Troubleshooting-Universal)**
 <!-- /quip -->
 
 **Paths:** `adapters/unifi-gateway/` (v2 adapter) or `Public/unifi/` (sanitized bundle)

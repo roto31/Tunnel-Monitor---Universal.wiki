@@ -5,9 +5,25 @@
 # Troubleshooting — Pulse / Ivanti ISAC
 
 <!-- quip -->
-> 💬 **jordan.thesis:** Check Trusted Server. Trust me. Three days.
+> ☕ **Chapter 9 of 18: Three days**
 >
-> 💬 **maya_ships_it:** And then you told me *all* about it.
+> *Jordan, still on the subject he thought they were on, opened a troubleshooting page.*
+>
+> **Jordan:** Check Trusted Server. Trust me. I lost three days to that.
+>
+> **Maya:** Three days, and you kept going?
+>
+> **Jordan:** I don't give up after three days.
+>
+> *Maya looked at him over the rim of her cup until he noticed, and a while after.*
+>
+> **Maya:** Remember you said that.
+>
+> **Jordan:** Is this about Pulse?
+>
+> 📱 *Sam, by text:* Write it down, Jordan.
+>
+> [← Previous](Pulse-Ivanti) · **[Next chapter →](Linux-Install)**
 <!-- /quip -->
 
 **vpn_type:** `pulse`, `ivanti`  

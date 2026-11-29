@@ -5,7 +5,23 @@
 # macOS host hardening — uvpn-statusd
 
 <!-- quip -->
-> 🔒 *What stays under these covers stays encrypted. Maya approves.*
+> 🔒 **Under the covers: Maya**
+>
+> *Getting up from the table, chapter 10*
+>
+> 💭 *Stand up slowly. Slowly reads as confident. Quickly reads as exactly what it is.*
+>
+> 💭 *Lock it down, Maya. Face first. Then the zipper. The rest is a lost cause.*
+>
+> 💭 *Do not look back to see if Alex is watching. Look back. He is watching a spoon. Sam is watching me. Good. Someone should.*
+>
+> 💭 *Cold water on the wrists. Count to sixty. Lose count at nine because he said "consistent."*
+>
+> 💭 *There is a drawer at home. It has never once asked me a follow-up question.*
+>
+> 💭 *Walk back like nothing needs patching.*
+>
+> [← Previous](Security) · **[Next →](Security-Linux-Hardening)**
 <!-- /quip -->
 
 Prefer **per-user** portal on the Mac that runs the VPN client (Forti/Pulse/Cisco often require GUI session).

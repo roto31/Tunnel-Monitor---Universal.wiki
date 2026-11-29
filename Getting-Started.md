@@ -5,7 +5,7 @@
 # Getting Started
 
 <!-- quip -->
-> ☕ **Chapter 2 of 12: Hello, in writing**
+> ☕ **Chapter 2 of 18: Hello, in writing**
 >
 > *Alex arrived at 8:58, sat down across from her, smiled at the table and opened a laptop. Not one word came out. Then her screen lit.*
 >

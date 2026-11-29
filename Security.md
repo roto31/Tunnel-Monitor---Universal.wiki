@@ -5,7 +5,13 @@
 # uvpn security documentation
 
 <!-- quip -->
-> 🔒 *Under these covers: nothing gets in without a token. The whole group finds that reassuring. One of them finds it a little thrilling.*
+> 🔒 **Under the covers: what we took out of the main story**
+>
+> 💭 *Under these covers: nothing gets in without a token. The whole group finds that reassuring. One of them finds it a little thrilling.*
+>
+> 💭 *Security is what runs where nobody can see it. So are these: what each of them was thinking while adjusting, standing up and going to take a break. Thoughts only.*
+>
+> [← Previous](Releases) · **[Next →](Security-macOS-Hardening)**
 <!-- /quip -->
 
 Optional **read-only status portal** (`uvpn-statusd`) for private overlay access (LAN, Tailscale, site VPN). Disabled by default; install `[portal]` extra only when needed.

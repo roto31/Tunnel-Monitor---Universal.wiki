@@ -5,7 +5,7 @@
 # Palo Alto GlobalProtect
 
 <!-- quip -->
-> ☕ **Chapter 4 of 12: The right button**
+> ☕ **Chapter 4 of 18: The right button**
 >
 > **Maya:** I've been thinking about your right button all morning.
 >
@@ -19,7 +19,7 @@
 >
 > *Alex shifted forward. Maya shifted in her seat and stayed shifted.*
 >
-> [← Previous](macOS-Install) · **[Next chapter →](Diagnoses-and-Alerts)**
+> [← Previous](macOS-Install) · **[Next chapter →](Cisco-AnyConnect)**
 <!-- /quip -->
 
 **vpn_type:** `globalprotect` or `gp`  

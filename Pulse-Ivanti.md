@@ -5,7 +5,7 @@
 # Pulse Secure / Ivanti Secure Access Client
 
 <!-- quip -->
-> ☕ **Chapter 6 of 12: Jordan arrives**
+> ☕ **Chapter 8 of 18: Jordan arrives**
 >
 > *Jordan showed up late, laptop covered in stickers, and took the third chair.*
 >
@@ -21,7 +21,7 @@
 >
 > *Jordan adjusted how he was sitting. Then adjusted the adjustment.*
 >
-> [← Previous](Diagnoses-and-Alerts) · **[Next chapter →](Linux-Install)**
+> [← Previous](WireGuard) · **[Next chapter →](Troubleshooting-Pulse-Ivanti)**
 <!-- /quip -->
 
 **vpn_type:** `pulse` or `ivanti`  

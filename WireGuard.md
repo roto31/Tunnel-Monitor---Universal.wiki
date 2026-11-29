@@ -5,7 +5,25 @@
 # WireGuard
 
 <!-- quip -->
-> 💬 **alex.freelance:** Lean, quick, and it still wants a handshake first. 🤝
+> ☕ **Chapter 7 of 18: The handshake**
+>
+> *Maya's hands were the only part of her not under the jacket.*
+>
+> **Alex:** WireGuard won't send anything until there's a handshake.
+>
+> *Maya held her hand out across the table.*
+>
+> **Maya:** Neither will I.
+>
+> *He shook it. Firmly. Professionally. Then he forgot to let go.*
+>
+> **Maya:** How often does yours renew?
+>
+> **Alex:** Every couple of minutes, while there is traffic.
+>
+> **Maya:** Then we'd better keep talking.
+>
+> [← Previous](Diagnoses-and-Alerts) · *The scene continues down this page.*
 <!-- /quip -->
 
 **vpn_type:** `wireguard`  
@@ -136,7 +154,13 @@ Monitoring hosts should run `uvpn check` under the same privileges that can exec
 ---
 
 <!-- quip -->
-> 💬 **alex.freelance:** Barely says hello and it's already in.
+> ☕ *Two minutes passed. Neither of them mentioned that the handshake had not ended.*
+>
+> **Maya:** You're still holding on.
+>
+> **Alex:** Am I supposed to stop?
+>
+> **Maya:** Not on my account.
 <!-- /quip -->
 
 ## 4. Connection lifecycle
@@ -169,7 +193,11 @@ WireGuard uses pre-shared public keys in config—no username/password phase. uv
 ---
 
 <!-- quip -->
-> 💬 **alex.freelance:** Not much of a talker afterward.
+> ☕ **Alex:** It doesn't say much. Check the latest handshake.
+>
+> *Her thumb moved once across his knuckle.*
+>
+> **Maya:** That was the latest one.
 <!-- /quip -->
 
 ## 7. Logging and diagnostics
@@ -185,7 +213,11 @@ Kernel and module messages appear in system logs; `wg` itself is quiet. Use `tcp
 ---
 
 <!-- quip -->
-> 💬 **alex.freelance:** Check the handshake first.
+> ☕ **Alex:** No handshake usually means something in the way.
+>
+> *He looked at the sugar bowl between them, and moved it.*
+>
+> [← Previous](Diagnoses-and-Alerts) · **[Next chapter →](Pulse-Ivanti)**
 <!-- /quip -->
 
 ## 9. Product troubleshooting

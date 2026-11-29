@@ -1,7 +1,7 @@
 # Linux install
 
 <!-- quip -->
-> ☕ **Chapter 7 of 12: Translation services**
+> ☕ **Chapter 10 of 18: Translation services**
 >
 > **Maya:** Jordan, tell Alex what I meant by "I like a thorough install."
 >
@@ -25,7 +25,7 @@
 >
 > **Jordan:** ...Oh.
 >
-> [← Previous](Pulse-Ivanti) · **[Next chapter →](Architecture)**
+> [← Previous](Troubleshooting-Pulse-Ivanti) · **[Next chapter →](Fortinet-FortiClient)**
 <!-- /quip -->
 
 Full guide: [docs/platform-linux/installation.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/platform-linux/installation.md)

@@ -1,7 +1,7 @@
 # macOS install
 
 <!-- quip -->
-> ☕ **Chapter 3 of 12: Top of the screen**
+> ☕ **Chapter 3 of 18: Top of the screen**
 >
 > **Maya:** I moved my chair. I can't see your menu bar from over there.
 >

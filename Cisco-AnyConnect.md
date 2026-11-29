@@ -5,7 +5,21 @@
 # Cisco AnyConnect / Secure Client
 
 <!-- quip -->
-> 💬 **maya_ships_it:** *Any* connect? Bold promise.
+> ☕ **Chapter 5 of 18: Any connect**
+>
+> *Alex turned his laptop so she could read the next page with him.*
+>
+> **Maya:** Any connect. Bold promise.
+>
+> **Alex:** It's just the name. It's called Secure Client now.
+>
+> **Maya:** Pity. I liked a name that offered something.
+>
+> 📱 *Sam, by text:* Offer her something.
+>
+> *Alex offered her the sugar. She took it slowly, hung her jacket on the back of her chair and did not break eye contact once.*
+>
+> [← Previous](Palo-Alto-GlobalProtect) · *The scene continues down this page.*
 <!-- /quip -->
 
 **vpn_type:** `cisco_anyconnect`  
@@ -138,7 +152,11 @@ Exact strings depend on headend and profile, but adapters look for tokens such a
 ---
 
 <!-- quip -->
-> 💬 **maya_ships_it:** Foreplay by dialog box.
+> ☕ **Maya:** Walk me through your connection lifecycle.
+>
+> **Alex:** It asks, you answer, it lets you in.
+>
+> **Maya:** I can answer questions all day.
 <!-- /quip -->
 
 ## 4. Connection lifecycle
@@ -170,7 +188,11 @@ Profiles embed authentication server lists, certificate trust, and SAML/Posture 
 ---
 
 <!-- quip -->
-> 💬 **maya_ships_it:** Tell me everything, with timestamps.
+> ☕ **Maya:** Does it write down everything we do?
+>
+> **Alex:** With timestamps.
+>
+> *She thought about that for longer than a log file deserves.*
 <!-- /quip -->
 
 ## 7. Logging and diagnostics
@@ -186,7 +208,13 @@ Non-zero exit when binary missing or no profile loaded. uvpn distinguishes unsup
 ---
 
 <!-- quip -->
-> 💬 **maya_ships_it:** Any connect, they said.
+> ☕ **Alex:** If it will not connect, start with what it told you.
+>
+> **Maya:** I've been telling you things all morning.
+>
+> 📱 *Sam, by text:* She has. I have timestamps.
+>
+> [← Previous](Palo-Alto-GlobalProtect) · **[Next chapter →](Diagnoses-and-Alerts)**
 <!-- /quip -->
 
 ## 9. Product troubleshooting

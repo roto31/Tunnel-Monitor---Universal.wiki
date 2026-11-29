@@ -5,7 +5,21 @@
 # Threat model — uvpn-statusd (STRIDE)
 
 <!-- quip -->
-> 🔒 *Alex's favorite page. Everything awkward that could happen, thought through in advance.*
+> 🔒 **Under the covers: Alex**
+>
+> *Leaving sideways, chapter 17*
+>
+> 💭 *Everything just decrypted at once. The chair. The button. The sugar. The handshake. Oh.*
+>
+> 💭 *"Restroom" is an acceptable answer. "Air" is acceptable. Do not say both. Said both.*
+>
+> 💭 *Hold the hoodie casually. There is no casual way to hold a hoodie. Why is this undocumented.*
+>
+> 💭 *She waited all day. On purpose. She likes watching me work it out. I like being watched while I do. Add that to the threat model.*
+>
+> 💭 *Breathe in for four. Out for four. Go back with one whole sentence and say it to her face. She seemed very clear that looking is allowed.*
+>
+> [← Previous](Security-NIST-Architecture) · **[Next →](Security-Verification)**
 <!-- /quip -->
 
 **Scope:** FastAPI status portal on macOS/Linux monitoring hosts, private overlay only.  

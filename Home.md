@@ -23,7 +23,7 @@ uvpn told Maya *where* it hurt: `VPN_NEGOTIATION_FAILED`. IT fixed the route in 
 
 **uvpn** runs on **Linux and macOS**, compares VPN client state to probes you care about, and names the mismatch (`VPN_NEGOTIATION_FAILED`, `DDNS_DRIFT`, …) before you fix the wrong layer. It is **not** a VPN client.
 
-> ☕ **Chapter 1 of 12: Coffee at 9**
+> ☕ **Chapter 1 of 18: Coffee at 9**
 >
 > *Maya said nine. She was there at 8:30, with the good table, her MacBook open and the thread already up.*
 >

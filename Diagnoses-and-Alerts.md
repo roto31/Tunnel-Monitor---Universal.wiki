@@ -5,7 +5,7 @@
 # Diagnoses and alerts (uvpn)
 
 <!-- quip -->
-> ☕ **Chapter 5 of 12: Name it**
+> ☕ **Chapter 6 of 18: Name it**
 >
 > **Maya:** Diagnose me.
 >
@@ -19,7 +19,7 @@
 >
 > *Alex's ears turned a color the traffic light does not offer.*
 >
-> *The café was warm. Maya pulled on her jacket anyway, zipped it to a very deliberate height and folded her arms over it.*
+> *The café was warm. Maya took her jacket off the back of her chair, pulled it on anyway, zipped it to a very deliberate height and folded her arms over it.*
 >
 > **Maya:** Cold. All of a sudden. Can't imagine what did that.
 >
@@ -29,7 +29,7 @@
 >
 > <img src="images/story/uvpn-healthy.svg" width="360" alt="Maya&#x27;s menu bar: HEALTHY. Path looks good.. The VPN client and your probe agree.. No action required.">
 >
-> [← Previous](Palo-Alto-GlobalProtect) · **[Next chapter →](Pulse-Ivanti)**
+> [← Previous](Cisco-AnyConnect) · **[Next chapter →](WireGuard)**
 <!-- /quip -->
 
 Universal build — diagnosis from `src/uvpn/core/diagnosis.py`. Legacy bash codes (`GATEWAY_UNREACHABLE`, `DISAGREEMENT`) are documented under [Troubleshooting-Legacy-Public](Troubleshooting-Legacy-Public).

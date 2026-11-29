@@ -5,7 +5,23 @@
 # Fortinet FortiClient
 
 <!-- quip -->
-> 💬 **alex.freelance:** My other client. We have history. It leaves me hanging.
+> ☕ **Chapter 11 of 18: Left hanging**
+>
+> *Alex, to be useful, changed the subject to his other client.*
+>
+> **Alex:** This is my other client. We have history. It leaves me hanging.
+>
+> *Maya looked at the gray hoodie over the back of his chair, worn soft at the cuffs.*
+>
+> **Maya:** Is that from the same era?
+>
+> **Alex:** It has seen some long connections.
+>
+> **Maya:** I don't leave people hanging, Alex. I like to see things through.
+>
+> *He pulled the hoodie into his lap, for no reason he could have explained.*
+>
+> [← Previous](Linux-Install) · *The scene continues down this page.*
 <!-- /quip -->
 
 **vpn_type:** `fortinet` or `forticlient`  
@@ -186,7 +202,11 @@ FortiESNAC registers the endpoint to EMS (`--register`, `--details` on Windows).
 ---
 
 <!-- quip -->
-> 💬 **alex.freelance:** Connect, hold, disconnect. Usually in that order.
+> ☕ **Alex:** Connect, hold, disconnect. Usually in that order.
+>
+> **Maya:** Tell me more about hold.
+>
+> **Jordan:** She wants the middle part.
 <!-- /quip -->
 
 ## 4. Connection lifecycle
@@ -220,7 +240,9 @@ uvpn performs read-only status checks.
 ---
 
 <!-- quip -->
-> 💬 **alex.freelance:** It remembers more than I'd like.
+> ☕ **Alex:** It remembers more than I would like.
+>
+> **Maya:** So will I.
 <!-- /quip -->
 
 ## 7. Logging and diagnostics
@@ -236,7 +258,13 @@ Subcommand exit codes are not fully enumerated in public excerpts; uvpn treats r
 ---
 
 <!-- quip -->
-> 💬 **alex.freelance:** Where it leaves me hanging.
+> ☕ **Alex:** When it drops, I check where it left off.
+>
+> **Maya:** We left off at your lap.
+>
+> 📱 *Sam, by text:* Hoodie is doing important work.
+>
+> [← Previous](Linux-Install) · **[Next chapter →](Architecture)**
 <!-- /quip -->
 
 ## 9. Product troubleshooting

@@ -1,7 +1,7 @@
 # Releases
 
 <!-- quip -->
-> ☕ **Chapter 12 of 12: The one nobody scheduled**
+> ☕ **Chapter 18 of 18: The one nobody scheduled**
 >
 > *Alex was gone long enough for the ice to melt. He came back pink, composed and unable to look at the jacket. Nobody asked. Everybody wondered.*
 >
@@ -19,9 +19,11 @@
 >
 > *Maya, never once short of words, had none.*
 >
+> *Jordan did not move from his seat. He had said he did not give up after three days, and this had been one.*
+>
 > *She opened the Sunday invite and made it four seats. She pushed the empty one out with her foot and did not look two tables over.*
 >
-> *Sam, who only ever watched, looked at the chair for a long time. Then he picked up his cup and sat down in it.*
+> *Sam, who only ever watched, looked at the chair for a long time. Then he picked up his cup and sat down in it. His Sundays had been open long enough.*
 >
 > "For the record," he said, "I'm still directing."
 >
@@ -33,7 +35,7 @@
 >
 > <img src="images/story/calendar-invite.svg" width="360" alt="New event: Coffee. Sundays, 9:00 AM. Repeats weekly.. Four seats. Four invited.. Updated by Maya">
 >
-> [← Previous](Troubleshooting-Universal) · [Start over](Home)
+> [← Previous](Troubleshooting-Universal) · [Start over](Home) · **[Afterword: what we took out →](Security)**
 <!-- /quip -->
 
 ## uvpn (Universal product)

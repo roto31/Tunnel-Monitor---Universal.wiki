@@ -5,7 +5,21 @@
 # NIST-aligned status portal architecture (uvpn-statusd)
 
 <!-- quip -->
-> 🔒 *What the group likes under here: every boundary drawn, labeled and respected.*
+> 🔒 **Under the covers: Sam**
+>
+> *Going for a refill, chapter 16*
+>
+> 💭 *Two tables was a design decision. Defense in depth. Every boundary drawn and labeled.*
+>
+> 💭 *She offered a chair. Never accept the first connection. Verify.*
+>
+> 💭 *I have not wanted to be seen in a long while. Inconvenient time to find out I still do.*
+>
+> 💭 *A refill is a legitimate business reason. Take the long way. Do not look at her mouth on the way past. Audit failed.*
+>
+> 💭 *Came back with an empty cup. That is going to be in the logs.*
+>
+> [← Previous](Security-Linux-Hardening) · **[Next →](Security-Threat-Model)**
 <!-- /quip -->
 
 **Component:** Optional FastAPI read-only portal (`uvpn-statusd`) on the same host as `uvpn check`.  

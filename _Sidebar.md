@@ -2,6 +2,31 @@
 
 ---
 
+<!-- quip -->
+**☕ Read the story**
+
+1. [Coffee at 9](Home)
+2. [Hello, in writing](Getting-Started)
+3. [Top of the screen](macOS-Install)
+4. [The right button](Palo-Alto-GlobalProtect)
+5. [Any connect](Cisco-AnyConnect)
+6. [Name it](Diagnoses-and-Alerts)
+7. [The handshake](WireGuard)
+8. [Jordan arrives](Pulse-Ivanti)
+9. [Three days](Troubleshooting-Pulse-Ivanti)
+10. [Translation services](Linux-Install)
+11. [Left hanging](Fortinet-FortiClient)
+12. [Layers](Architecture)
+13. [No proposal chosen](IPsec-IKEv2)
+14. [A standing thing](Scheduling)
+15. [Open Sundays](OpenVPN)
+16. [Two tables over](UniFi-Gateway)
+17. [The Wi-Fi drops](Troubleshooting-Universal)
+18. [The one nobody scheduled](Releases)
+
+[Afterword: Under the Covers](Security)
+<!-- /quip -->
+
 **[Home](Home)**
 
 ### Universal (uvpn)

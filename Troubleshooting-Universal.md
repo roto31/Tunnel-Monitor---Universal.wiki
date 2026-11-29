@@ -5,17 +5,17 @@
 # Universal troubleshooting (uvpn)
 
 <!-- quip -->
-> ☕ **Chapter 11 of 12: The Wi-Fi drops**
+> ☕ **Chapter 17 of 18: The Wi-Fi drops**
 >
 > *At 11:40 the café Wi-Fi died, and the thread with it. uvpn said* `OUR_INTERNET_DOWN`*: yellow, and the failure count held where it was.*
 >
-> *No screens to hide behind. Maya turned to Alex, close enough to smell coffee and clean laundry, and waited.*
+> *No screens to hide behind. Maya turned to Alex, close enough to smell coffee and clean laundry. She reached for the hand she had borrowed once already. He let her keep it, and she waited.*
 >
 > "It's not your VPN," Alex said, with nowhere to look but at her. Quietly. "It's the room."
 >
 > "Say something else."
 >
-> *Alex opened his mouth, closed it, and reached for the laptop as the Wi-Fi came back.*
+> *Alex opened his mouth, closed it, and reached for the laptop with his other hand as the Wi-Fi came back.*
 >
 > **Alex:** I had a whole sentence.
 >
@@ -27,7 +27,7 @@
 >
 > "Oh," said Alex.
 >
-> *He stood, sat, stood again and took his hoodie with him, holding it in an unusual way. "Restroom," he told a chair. "Air. Both." He left sideways.*
+> *He stood, sat, stood again and took the gray hoodie off the back of his chair, holding it in an unusual way. "Restroom," he told a chair. "Air. Both." He left sideways.*
 >
 > <img src="images/story/uvpn-wifi-down.svg" width="360" alt="Cafe Wi-Fi, 11:40: OUR_INTERNET_DOWN. Your machine could not reach the internet. check, so uvpn paused VPN failure counting.">
 >

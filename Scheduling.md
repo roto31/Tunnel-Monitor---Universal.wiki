@@ -5,7 +5,7 @@
 # Scheduling
 
 <!-- quip -->
-> ☕ **Chapter 9 of 12: A standing thing**
+> ☕ **Chapter 14 of 18: A standing thing**
 >
 > **Maya:** How often does it check on you?
 >
@@ -25,7 +25,7 @@
 >
 > <img src="images/story/calendar-jordan.svg" width="360" alt="Jordan: Outlook on a Mac: Coffee, Sundays 9:00 AM, repeats weekly">
 >
-> [← Previous](Architecture) · **[Next chapter →](UniFi-Gateway)**
+> [← Previous](IPsec-IKEv2) · **[Next chapter →](OpenVPN)**
 <!-- /quip -->
 
 Periodic `uvpn check` without manual cron.

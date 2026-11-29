@@ -5,7 +5,7 @@
 # Architecture
 
 <!-- quip -->
-> ☕ **Chapter 8 of 12: Layers**
+> ☕ **Chapter 12 of 18: Layers**
 >
 > **Maya:** Explain the layers. All of them. Don't rush to the bottom.
 >
@@ -23,7 +23,7 @@
 >
 > **Jordan:** Temporarily.
 >
-> [← Previous](Linux-Install) · **[Next chapter →](Scheduling)**
+> [← Previous](Fortinet-FortiClient) · **[Next chapter →](IPsec-IKEv2)**
 <!-- /quip -->
 
 uvpn uses a **layered, adapter-based** design. All interfaces share one Python `MonitorEngine` via **MonitorAPI**.
