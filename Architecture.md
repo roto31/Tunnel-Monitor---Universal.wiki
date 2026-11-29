@@ -4,6 +4,28 @@
 
 # Architecture
 
+<!-- quip -->
+> ☕ **Chapter 8 of 12: Layers**
+>
+> **Maya:** Explain the layers. All of them. Don't rush to the bottom.
+>
+> **Alex:** Interfaces on top, then the API, the engine and the adapters.
+>
+> *Alex explained for nine minutes, in perfect order, and got braver with each one. Maya's coffee went cold. Jordan forgot he had any.*
+>
+> **Alex:** Am I going on too long?
+>
+> **Maya:** If you stop now I'll never forgive you.
+>
+> *Halfway through the adapters, Jordan excused himself. He came back with water still on his collar and sat down with enormous care.*
+>
+> **Maya:** Better?
+>
+> **Jordan:** Temporarily.
+>
+> [← Previous](Linux-Install) · **[Next chapter →](Scheduling)**
+<!-- /quip -->
+
 uvpn uses a **layered, adapter-based** design. All interfaces share one Python `MonitorEngine` via **MonitorAPI**.
 
 Full documentation with Mermaid diagrams:

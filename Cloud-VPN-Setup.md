@@ -1,5 +1,9 @@
 # Cloud VPN setup
 
+<!-- quip -->
+> 💬 **jordan.thesis:** Someone else's hardware. I'm trying not to be needy.
+<!-- /quip -->
+
 **No AWS / Azure / GCP API adapter exists.** Monitoring is host-based (ping on a VM or on-prem LAN client).
 
 Full guide: [cloud-vpn.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/Public/docs/v2/setup/cloud-vpn.md)
@@ -18,6 +22,10 @@ Full guide: [cloud-vpn.md](https://github.com/roto31/Tunnel-Monitor---Universal/
 2. Security group/NACL allows ICMP to `REMOTE_LAN_IP`.
 3. Install [Linux LAN client](Linux-LAN-Client) or [Generic Linux Gateway](Generic-Linux-Gateway).
 4. Verify `ping REMOTE_LAN_IP` before enabling timer.
+
+<!-- quip -->
+> 💬 **maya_ships_it:** Everyone has them. Say yours early.
+<!-- /quip -->
 
 ## Limits
 

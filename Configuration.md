@@ -1,5 +1,11 @@
 # Configuration
 
+<!-- quip -->
+> 💬 **alex.freelance:** This page is about `config.env`, the Tunnel Monitor side. uvpn has its own `config.json`.
+>
+> 💬 **maya_ships_it:** Two files. You're very particular. I like it.
+<!-- /quip -->
+
 All runtime settings live in **`config.env`** (mode `0600`). Installers copy from `config.env.template` on first run and **never overwrite** an existing file on re-install.
 
 ## Topology (all roles)
@@ -32,6 +38,10 @@ All runtime settings live in **`config.env`** (mode `0600`). Installers copy fro
 | `GATEWAY_STATE_PATH` | `/data/tunnel-monitor/state` |
 
 Legacy `ROUTER_*` and `UDR7_*` keys are accepted for entire core 2.x.
+
+<!-- quip -->
+> 💬 **maya_ships_it:** A little slower. There.
+<!-- /quip -->
 
 ## Tuning
 

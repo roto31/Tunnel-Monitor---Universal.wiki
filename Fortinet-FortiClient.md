@@ -4,6 +4,10 @@
 
 # Fortinet FortiClient
 
+<!-- quip -->
+> 💬 **alex.freelance:** My other client. We have history. It leaves me hanging.
+<!-- /quip -->
+
 **vpn_type:** `fortinet` or `forticlient`  
 **Pinned client line:** FortiClient 7.4.x (Linux / Windows / macOS administration guides)
 
@@ -181,6 +185,10 @@ FortiESNAC registers the endpoint to EMS (`--register`, `--details` on Windows).
 
 ---
 
+<!-- quip -->
+> 💬 **alex.freelance:** Connect, hold, disconnect. Usually in that order.
+<!-- /quip -->
+
 ## 4. Connection lifecycle
 
 | Reported state | Meaning |
@@ -211,6 +219,10 @@ uvpn performs read-only status checks.
 
 ---
 
+<!-- quip -->
+> 💬 **alex.freelance:** It remembers more than I'd like.
+<!-- /quip -->
+
 ## 7. Logging and diagnostics
 
 Interactive diagnostics live in the FortiClient GUI. EMS may collect logs centrally. Endpoint registration status is available via FortiESNAC `--details` on Windows—outside uvpn’s VPN status path.
@@ -222,6 +234,10 @@ Interactive diagnostics live in the FortiClient GUI. EMS may collect logs centra
 Subcommand exit codes are not fully enumerated in public excerpts; uvpn treats recognizable stdout as authoritative. Empty or unknown output with non-zero exit → ambiguous or unsupported.
 
 ---
+
+<!-- quip -->
+> 💬 **alex.freelance:** Where it leaves me hanging.
+<!-- /quip -->
 
 ## 9. Product troubleshooting
 

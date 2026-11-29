@@ -1,5 +1,9 @@
 # VPN platform research
 
+<!-- quip -->
+> 💬 **jordan.thesis:** I read all the citations. It was a good night for me.
+<!-- /quip -->
+
 **Full synthesis (repo):** [research-vpn-platforms.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/architecture/research-vpn-platforms.md)
 
 **Per-platform incorporated guides:** [docs/vpn-solutions/](https://github.com/roto31/Tunnel-Monitor---Universal/tree/main/docs/vpn-solutions) — each ends with a **Citations** table (vendor + RFC links).

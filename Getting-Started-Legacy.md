@@ -1,5 +1,9 @@
 # Legacy Getting Started
 
+<!-- quip -->
+> 💬 **sam_is_the_noc:** The way we used to do it. Slower, more manual.
+<!-- /quip -->
+
 > Archived bash stack. New installs: [Getting Started](Getting-Started) (uvpn).
 
 ## Mac LAN client

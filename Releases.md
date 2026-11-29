@@ -1,5 +1,41 @@
 # Releases
 
+<!-- quip -->
+> ☕ **Chapter 12 of 12: The one nobody scheduled**
+>
+> *Alex was gone long enough for the ice to melt. He came back pink, composed and unable to look at the jacket. Nobody asked. Everybody wondered.*
+>
+> *By closing time the cups were stacked and nobody had moved. Maya was flushed, wide awake and thoroughly listened to.*
+>
+> **Maya:** I've had all of your attention all day and I want it again. All three of you. I'm not choosing.
+>
+> **Jordan:** Is this a hint?
+>
+> **Maya:** No, Jordan. This is me saying it.
+>
+> *Silence. Then Alex shut the laptop. All the way. Looked right at her.*
+>
+> "I got that one," said Alex. "I got it the first time you moved your chair. I just didn't want to get it wrong."
+>
+> *Maya, never once short of words, had none.*
+>
+> *She opened the Sunday invite and made it four seats. She pushed the empty one out with her foot and did not look two tables over.*
+>
+> *Sam, who only ever watched, looked at the chair for a long time. Then he picked up his cup and sat down in it.*
+>
+> "For the record," he said, "I'm still directing."
+>
+> "Then direct," said Maya. "Slowly."
+>
+> *At home that night the drawer was still a perfectly good plan. For the first time it was only one of them, and she lay awake replaying four words.*
+>
+> **The End.** Until the next release.
+>
+> <img src="images/story/calendar-invite.svg" width="360" alt="New event: Coffee. Sundays, 9:00 AM. Repeats weekly.. Four seats. Four invited.. Updated by Maya">
+>
+> [← Previous](Troubleshooting-Universal) · [Start over](Home)
+<!-- /quip -->
+
 ## uvpn (Universal product)
 
 | Version | Tag | Status | Notes |

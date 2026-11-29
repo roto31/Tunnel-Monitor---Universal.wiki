@@ -1,5 +1,11 @@
 # Signal flow and architecture
 
+<!-- quip -->
+> 💬 **maya_ships_it:** I'm very good at signals. Receiving them is your job.
+>
+> 💬 **jordan.thesis:** Which signals?
+<!-- /quip -->
+
 Production Mermaid diagrams for v2 core **2.0.0**. Full text:
 [repo doc](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/Public/docs/v2/signal-flow-and-architecture.md).
 

@@ -1,5 +1,9 @@
 # Open-source VPN setup
 
+<!-- quip -->
+> 💬 **alex.freelance:** Everything's out in the open. Nowhere to hide.
+<!-- /quip -->
+
 Transport (IPsec / OpenVPN / WireGuard) is **independent** of monitoring: if `REMOTE_LAN_IP` is routed, ping checks work.
 
 Full guide: [open-source-vpn.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/Public/docs/v2/setup/open-source-vpn.md)

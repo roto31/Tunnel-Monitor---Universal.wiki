@@ -1,5 +1,9 @@
 # Generic Linux Gateway
 
+<!-- quip -->
+> 💬 **jordan.thesis:** No vendor, no labels. Just seeing where it goes.
+<!-- /quip -->
+
 **Path:** `adapters/generic-linux-gateway/`
 
 For any Linux router with systemd and SSH — **no UniFi-specific diagnostics**.

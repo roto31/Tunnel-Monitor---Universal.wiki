@@ -4,6 +4,10 @@
 
 # Verification and audit plan — status portal
 
+<!-- quip -->
+> 🔒 *Maya's rule: don't tell her you're trustworthy. Show her, and show her again on a schedule.*
+<!-- /quip -->
+
 Evidence for **NIST SP 800-53 Rev 5 Moderate** mapping lives in [ctm-portal.csv](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/security/ctm-portal.csv). Update **Last_Tested** after each activity.
 
 ---

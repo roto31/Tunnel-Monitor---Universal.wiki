@@ -1,5 +1,11 @@
 # macOS GUI
 
+<!-- quip -->
+> 💬 **maya_ships_it:** The one with the little dot. Show me. 🟢
+>
+> 💬 **alex.freelance:** The right button is **Run check**. 🔘
+<!-- /quip -->
+
 Swift menu bar app reading `~/.config/uvpn/state.json`.
 
 ```bash

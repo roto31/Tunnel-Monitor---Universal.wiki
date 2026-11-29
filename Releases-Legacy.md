@@ -1,5 +1,9 @@
 # Legacy Releases
 
+<!-- quip -->
+> 💬 **maya_ships_it:** Exes. We don't have to talk about all of them.
+<!-- /quip -->
+
 > Bash macOS `.pkg` and `.app.zip`. uvpn releases: [Releases](Releases).
 
 | Version | Tag | Artifact |

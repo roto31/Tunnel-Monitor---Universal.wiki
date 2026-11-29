@@ -1,5 +1,9 @@
 # VPN platform compatibility
 
+<!-- quip -->
+> 💬 **alex.freelance:** Compatibility check. Better to know before coffee.
+<!-- /quip -->
+
 Full matrix:
 [repo doc](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/Public/docs/v2/vpn-platform-compatibility.md).
 
@@ -36,6 +40,10 @@ Full matrix:
 | Cisco, Fortinet, Palo Alto | **No adapter** | [Enterprise VPN](Enterprise-VPN-Setup) |
 | AWS, Azure, GCP | **No API adapter** | [Cloud VPN](Cloud-VPN-Setup) |
 | OpenVPN, WireGuard, strongSwan | **Transport-agnostic ping** | [Open-source VPN](Open-Source-VPN-Setup) |
+
+<!-- quip -->
+> 💬 **maya_ships_it:** Stated up front. Attractive.
+<!-- /quip -->
 
 ## Hard limits
 

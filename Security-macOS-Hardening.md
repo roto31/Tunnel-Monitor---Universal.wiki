@@ -4,6 +4,10 @@
 
 # macOS host hardening — uvpn-statusd
 
+<!-- quip -->
+> 🔒 *What stays under these covers stays encrypted. Maya approves.*
+<!-- /quip -->
+
 Prefer **per-user** portal on the Mac that runs the VPN client (Forti/Pulse/Cisco often require GUI session).
 
 ## Run locally (development / small office)

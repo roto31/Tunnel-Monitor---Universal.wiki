@@ -1,5 +1,9 @@
 # Adapter Version Matrix
 
+<!-- quip -->
+> 💬 **alex.freelance:** Size isn't everything. Version is.
+<!-- /quip -->
+
 Enterprise adapter supported client builds for **uvpn v1.0.0**.
 
 Full document: [docs/architecture/adapter-version-matrix.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/architecture/adapter-version-matrix.md)

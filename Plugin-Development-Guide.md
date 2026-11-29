@@ -1,5 +1,9 @@
 # Plugin development guide
 
+<!-- quip -->
+> 💬 **alex.freelance:** Build your own adapter. Plug it in and see if we click.
+<!-- /quip -->
+
 [docs/architecture/plugin-adapters.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/architecture/plugin-adapters.md)
 
 ## Steps

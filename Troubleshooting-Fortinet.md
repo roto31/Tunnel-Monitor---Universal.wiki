@@ -4,6 +4,10 @@
 
 # Troubleshooting — FortiClient
 
+<!-- quip -->
+> 💬 **alex.freelance:** Left hanging again. Let's find out where.
+<!-- /quip -->
+
 **vpn_type:** `fortinet`, `forticlient`  
 **Product guide:** [fortinet-forticlient.md](Fortinet-FortiClient)
 

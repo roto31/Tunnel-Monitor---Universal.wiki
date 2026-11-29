@@ -1,5 +1,9 @@
 # Mac LAN Client
 
+<!-- quip -->
+> 💬 **sam_is_the_noc:** My Mac, watching my gateway. We all have our thing.
+<!-- /quip -->
+
 **Path:** `Public/mac/`
 
 **Install root:** `/opt/tunnel-monitor/`
@@ -39,6 +43,10 @@ GATEWAY_USER="root"
 GATEWAY_KEY="/opt/tunnel-monitor/.ssh/id_ed25519"
 GATEWAY_STATE_PATH="/data/tunnel-monitor/state"
 ```
+
+<!-- quip -->
+> 💬 **maya_ships_it:** A cheat sheet. Naughty.
+<!-- /quip -->
 
 ## CLI cheat sheet
 

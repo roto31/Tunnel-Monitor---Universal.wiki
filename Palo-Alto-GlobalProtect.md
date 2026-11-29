@@ -4,6 +4,24 @@
 
 # Palo Alto GlobalProtect
 
+<!-- quip -->
+> ☕ **Chapter 4 of 12: The right button**
+>
+> **Maya:** I've been thinking about your right button all morning.
+>
+> **Alex:** Run check? It's very reliable.
+>
+> 📱 *Sam, by text:* She means you.
+>
+> *Alex started a word, abandoned it and did not look up for a full minute. Maya watched every second of it.*
+>
+> **Maya:** Take your time. I like watching you work out what to say.
+>
+> *Alex shifted forward. Maya shifted in her seat and stayed shifted.*
+>
+> [← Previous](macOS-Install) · **[Next chapter →](Diagnoses-and-Alerts)**
+<!-- /quip -->
+
 **vpn_type:** `globalprotect` or `gp`  
 **Pinned app line:** GlobalProtect app 6.x (Linux user guide 6.3+ CLI semantics)
 

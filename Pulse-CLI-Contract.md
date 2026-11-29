@@ -1,5 +1,11 @@
 # Pulse CLI Contract
 
+<!-- quip -->
+> 💬 **jordan.thesis:** A contract. So there *are* clear signals.
+>
+> 💬 **maya_ships_it:** Some of us have been giving them for a while.
+<!-- /quip -->
+
 **Full spec (repo):** [pulse-cli-contract.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/architecture/pulse-cli-contract.md)
 
 ## Maintainer records

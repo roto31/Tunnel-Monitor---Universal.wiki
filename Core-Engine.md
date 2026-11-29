@@ -1,5 +1,11 @@
 # Core Engine
 
+<!-- quip -->
+> 💬 **alex.freelance:** Under all the covers. This is where the work happens.
+>
+> 💬 **maya_ships_it:** Then don't stop on my account.
+<!-- /quip -->
+
 **Location:** `vendor/core/` (daily dev) and `tunnel-monitor-core/` (publish tree)
 
 **Entry point:** `bin/monitor-engine.sh`

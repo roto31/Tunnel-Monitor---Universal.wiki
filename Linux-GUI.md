@@ -1,5 +1,9 @@
 # Linux GUI
 
+<!-- quip -->
+> 💬 **jordan.thesis:** Buttons. Labeled ones. Even I can't miss these.
+<!-- /quip -->
+
 GTK4 native GUI with tkinter fallback.
 
 ```bash

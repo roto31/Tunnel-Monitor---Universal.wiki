@@ -4,6 +4,10 @@
 
 # Status portal (optional, private overlay)
 
+<!-- quip -->
+> 🔒 *Sam likes this part: you can look, you can't touch, and you need an invitation.*
+<!-- /quip -->
+
 Read-only **uvpn-statusd** for mobile or admin browsers on LAN/Tailscale. **Disabled by default** — requires `pip install -e ".[portal]"`.
 
 Security architecture: [NIST portal architecture](Security-NIST-Architecture)  

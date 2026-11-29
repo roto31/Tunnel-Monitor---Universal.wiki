@@ -1,5 +1,9 @@
 # GUI Operator Features
 
+<!-- quip -->
+> 💬 **maya_ships_it:** Show me what I get to touch.
+<!-- /quip -->
+
 uvpn v1.0 menu bar and GTK operator UX (Universal product — not legacy bash monitor).
 
 ## Linux GTK
@@ -21,6 +25,10 @@ uvpn v1.0 menu bar and GTK operator UX (Universal product — not legacy bash mo
 | Statistics / Logs / Diagnostics | Disclosure groups |
 | **Explain / Preflight / Adapters** | Shell to `uvpn` CLI; results in sheet |
 | **Run check** | Invokes `uvpn check` |
+
+<!-- quip -->
+> 💬 **sam_is_the_noc:** Gone quiet for too long. I've had that marriage.
+<!-- /quip -->
 
 ## Stale detection
 

@@ -4,6 +4,10 @@
 
 # VPN platform diagrams
 
+<!-- quip -->
+> 💬 **maya_ships_it:** Pictures. Finally. 👀
+<!-- /quip -->
+
 Mermaid diagrams and visual assets for vendor guides under [../vpn-solutions/](VPN-Research). Wiki mirror: regenerate with `python3 scripts/sync-wiki-vpn-guides.py` and edit this file for index pages.
 
 **Visual assets (PNG + SVG):** [../vpn-solutions/assets/](images)

@@ -4,6 +4,10 @@
 
 # Platform API (MonitorAPI)
 
+<!-- quip -->
+> 💬 **alex.freelance:** Ask nicely, get structured answers.
+<!-- /quip -->
+
 Full spec: [docs/architecture/platform-abstraction.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/architecture/platform-abstraction.md)
 
 ## Methods

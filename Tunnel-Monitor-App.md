@@ -1,5 +1,9 @@
 # Tunnel Monitor App
 
+<!-- quip -->
+> 💬 **sam_is_the_noc:** This one's mine. Same repository, different animal.
+<!-- /quip -->
+
 Native **macOS menu bar** application (SwiftUI). Reads `/opt/tunnel-monitor/state.json` — does not run its own health checks.
 
 **Source:** `Public/mac/app/TunnelMonitor/`  

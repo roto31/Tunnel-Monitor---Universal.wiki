@@ -4,6 +4,10 @@
 
 # Linux host hardening — uvpn-statusd
 
+<!-- quip -->
+> 🔒 *Jordan read this twice. Least privilege: ask only for what you need.*
+<!-- /quip -->
+
 ## Users and permissions
 
 ```bash

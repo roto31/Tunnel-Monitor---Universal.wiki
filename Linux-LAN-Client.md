@@ -1,5 +1,9 @@
 # Linux LAN Client
 
+<!-- quip -->
+> 💬 **jordan.thesis:** Sits on the local network and keeps an eye out. Relatable.
+<!-- /quip -->
+
 **Path:** `Public/linux/`
 
 **Install root:** `/opt/tunnel-monitor/`

@@ -4,6 +4,10 @@
 
 # Threat model — uvpn-statusd (STRIDE)
 
+<!-- quip -->
+> 🔒 *Alex's favorite page. Everything awkward that could happen, thought through in advance.*
+<!-- /quip -->
+
 **Scope:** FastAPI status portal on macOS/Linux monitoring hosts, private overlay only.  
 **Out of scope:** Internet-facing SaaS, iOS agent, VPN client configuration.
 

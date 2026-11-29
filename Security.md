@@ -4,6 +4,10 @@
 
 # uvpn security documentation
 
+<!-- quip -->
+> 🔒 *Under these covers: nothing gets in without a token. The whole group finds that reassuring. One of them finds it a little thrilling.*
+<!-- /quip -->
+
 Optional **read-only status portal** (`uvpn-statusd`) for private overlay access (LAN, Tailscale, site VPN). Disabled by default; install `[portal]` extra only when needed.
 
 | Document | Purpose |

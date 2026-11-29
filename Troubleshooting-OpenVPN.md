@@ -4,6 +4,10 @@
 
 # Troubleshooting — OpenVPN
 
+<!-- quip -->
+> 💬 **sam_is_the_noc:** Open about everything except why it dropped.
+<!-- /quip -->
+
 **vpn_type:** `openvpn`  
 **Product guide:** [openvpn.md](OpenVPN)
 

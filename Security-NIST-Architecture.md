@@ -4,6 +4,10 @@
 
 # NIST-aligned status portal architecture (uvpn-statusd)
 
+<!-- quip -->
+> 🔒 *What the group likes under here: every boundary drawn, labeled and respected.*
+<!-- /quip -->
+
 **Component:** Optional FastAPI read-only portal (`uvpn-statusd`) on the same host as `uvpn check`.  
 **Reachability:** Private overlay only (LAN, Tailscale, site VPN)—not internet-facing.  
 **Baseline:** Organizational mapping to **NIST SP 800-53 Rev 5 Moderate**; outcomes described with **NIST CSF 2.0** (NIST CSWP 29); TLS per **NIST SP 800-52 Rev 2**.

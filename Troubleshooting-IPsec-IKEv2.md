@@ -4,6 +4,10 @@
 
 # Troubleshooting — IPsec / IKEv2 (strongSwan)
 
+<!-- quip -->
+> 💬 **sam_is_the_noc:** Two phases, and somebody always loses interest in the second.
+<!-- /quip -->
+
 **vpn_type:** `ipsec`, `ikev2`  
 **Product guide:** [ipsec-ikev2.md](IPsec-IKEv2)
 

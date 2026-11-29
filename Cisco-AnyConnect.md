@@ -4,6 +4,10 @@
 
 # Cisco AnyConnect / Secure Client
 
+<!-- quip -->
+> 💬 **maya_ships_it:** *Any* connect? Bold promise.
+<!-- /quip -->
+
 **vpn_type:** `cisco_anyconnect`  
 **Reference:** Cisco Secure Client 5.x administration — local CLI customization chapter
 
@@ -133,6 +137,10 @@ Exact strings depend on headend and profile, but adapters look for tokens such a
 
 ---
 
+<!-- quip -->
+> 💬 **maya_ships_it:** Foreplay by dialog box.
+<!-- /quip -->
+
 ## 4. Connection lifecycle
 
 | State | Meaning |
@@ -161,6 +169,10 @@ Profiles embed authentication server lists, certificate trust, and SAML/Posture 
 
 ---
 
+<!-- quip -->
+> 💬 **maya_ships_it:** Tell me everything, with timestamps.
+<!-- /quip -->
+
 ## 7. Logging and diagnostics
 
 Client diagnostic logs are enabled via headend policy or local preference panes—not via `vpn state`.
@@ -172,6 +184,10 @@ Client diagnostic logs are enabled via headend policy or local preference panes�
 Non-zero exit when binary missing or no profile loaded. uvpn distinguishes unsupported install from disconnected session via adapter logic.
 
 ---
+
+<!-- quip -->
+> 💬 **maya_ships_it:** Any connect, they said.
+<!-- /quip -->
 
 ## 9. Product troubleshooting
 

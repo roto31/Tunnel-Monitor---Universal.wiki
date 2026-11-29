@@ -4,6 +4,14 @@
 
 # CLI
 
+<!-- quip -->
+> 💬 **alex.freelance:** For people who like to be hands-on.
+>
+> 💬 **maya_ships_it:** Is that an offer or a feature?
+>
+> 💬 **alex.freelance:** ...It's a terminal.
+<!-- /quip -->
+
 Full guide: [docs/platform-linux/cli-usage.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/platform-linux/cli-usage.md)
 
 ## Commands
@@ -27,6 +35,10 @@ bash scripts/uvpn check
 ```
 
 Uses `.venv` Python when present.
+
+<!-- quip -->
+> 💬 **alex.freelance:** It tells you how it went. No guessing. I wish people did that.
+<!-- /quip -->
 
 ## Exit codes
 

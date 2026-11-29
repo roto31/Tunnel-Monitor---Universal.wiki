@@ -1,5 +1,9 @@
 # WAN Guard
 
+<!-- quip -->
+> 💬 **sam_is_the_noc:** Keeps your name from going home with the wrong address.
+<!-- /quip -->
+
 **Optional hub-only module** for dual-WAN setups where the remote site dials a **DDNS hostname**.
 
 **Path:** `adapters/unifi-gateway/modules/wan-guard/` or `Public/unifi/wan-guard/`
@@ -21,6 +25,10 @@ Append keys from `config-additions.env` to `/data/tunnel-monitor/config.env`, th
 bash modules/wan-guard/install.sh   # or unifi/wan-guard/install.sh
 wan-guard --status
 ```
+
+<!-- quip -->
+> 💬 **maya_ships_it:** Boundaries. Respect them.
+<!-- /quip -->
 
 ## Do not install on
 

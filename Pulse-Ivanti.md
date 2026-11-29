@@ -4,6 +4,26 @@
 
 # Pulse Secure / Ivanti Secure Access Client
 
+<!-- quip -->
+> ☕ **Chapter 6 of 12: Jordan arrives**
+>
+> *Jordan showed up late, laptop covered in stickers, and took the third chair.*
+>
+> **Jordan:** Sorry. What did I miss?
+>
+> **Maya:** I've been dropping hints for an hour.
+>
+> **Jordan:** About Pulse?
+>
+> **Maya:** Sit closer and I'll tell you.
+>
+> *He sat closer. He still thought it was about Pulse. His knee did not move away, though.*
+>
+> *Jordan adjusted how he was sitting. Then adjusted the adjustment.*
+>
+> [← Previous](Diagnoses-and-Alerts) · **[Next chapter →](Linux-Install)**
+<!-- /quip -->
+
 **vpn_type:** `pulse` or `ivanti`  
 **Pinned client line:** Ivanti Secure Access Client (ISAC) 22.x  
 **Legacy product names:** Pulse Secure desktop client, Pulse Connect Secure (gateway)

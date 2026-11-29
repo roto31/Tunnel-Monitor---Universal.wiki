@@ -4,6 +4,36 @@
 
 # Universal troubleshooting (uvpn)
 
+<!-- quip -->
+> ☕ **Chapter 11 of 12: The Wi-Fi drops**
+>
+> *At 11:40 the café Wi-Fi died, and the thread with it. uvpn said* `OUR_INTERNET_DOWN`*: yellow, and the failure count held where it was.*
+>
+> *No screens to hide behind. Maya turned to Alex, close enough to smell coffee and clean laundry, and waited.*
+>
+> "It's not your VPN," Alex said, with nowhere to look but at her. Quietly. "It's the room."
+>
+> "Say something else."
+>
+> *Alex opened his mouth, closed it, and reached for the laptop as the Wi-Fi came back.*
+>
+> **Alex:** I had a whole sentence.
+>
+> **Maya:** I'll wait. I'm so good at waiting. I'm lying. Hurry.
+>
+> *She tugged the zipper down an inch. "Still cold," she said, and held his eye until it landed.*
+>
+> *Alex looked at the jacket. At the warm room. At Jordan's collar. Everything from the last three hours arrived at once.*
+>
+> "Oh," said Alex.
+>
+> *He stood, sat, stood again and took his hoodie with him, holding it in an unusual way. "Restroom," he told a chair. "Air. Both." He left sideways.*
+>
+> <img src="images/story/uvpn-wifi-down.svg" width="360" alt="Cafe Wi-Fi, 11:40: OUR_INTERNET_DOWN. Your machine could not reach the internet. check, so uvpn paused VPN failure counting.">
+>
+> [← Previous](UniFi-Gateway) · **[Next chapter →](Releases)**
+<!-- /quip -->
+
 You landed here because something across a VPN did not respond—and the client may still look fine. uvpn names **which kind of problem** you have (client down, split tunnel, DDNS drift, remote site offline) so you do not burn time on the wrong fix.
 
 Applies to **every** supported `vpn_type`. Platform-specific CLI and log steps live in the [per-platform guides](Troubleshooting). Brand tone guide: [brand/narrative-and-voice.md](Brand-and-Voice).

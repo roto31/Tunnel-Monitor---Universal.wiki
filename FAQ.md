@@ -1,5 +1,11 @@
 # FAQ
 
+<!-- quip -->
+> 💬 **maya_ships_it:** I have questions.
+>
+> 💬 **alex.freelance:** I like being asked back.
+<!-- /quip -->
+
 ## What is "Universal"?
 
 Platform-agnostic P2P VPN monitoring — not the legacy bash UniFi monitor under `legacy/`.
@@ -25,6 +31,12 @@ WireGuard protocol specification (not RFC 7539, which defines ChaCha20-Poly1305)
 ## No GUI on Linux server?
 
 Use `bash scripts/uvpn-tui` or CLI.
+
+<!-- quip -->
+> 💬 **maya_ships_it:** Nothing's lighting up. 🫠
+>
+> 💬 **alex.freelance:** Read on. It happens.
+<!-- /quip -->
 
 ## macOS menu bar empty?
 

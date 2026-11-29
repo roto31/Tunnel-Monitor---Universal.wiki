@@ -1,5 +1,9 @@
 # Enterprise VPN setup (uvpn)
 
+<!-- quip -->
+> 💬 **maya_ships_it:** Corporate. Buttoned up. We'll see.
+<!-- /quip -->
+
 Full incorporated guides (sections 1–9, diagrams, visuals, uvpn config) live on each platform wiki page—not summaries.
 
 | Product | Wiki guide |

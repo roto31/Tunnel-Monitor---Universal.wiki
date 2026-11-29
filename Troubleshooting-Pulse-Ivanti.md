@@ -4,6 +4,12 @@
 
 # Troubleshooting — Pulse / Ivanti ISAC
 
+<!-- quip -->
+> 💬 **jordan.thesis:** Check Trusted Server. Trust me. Three days.
+>
+> 💬 **maya_ships_it:** And then you told me *all* about it.
+<!-- /quip -->
+
 **vpn_type:** `pulse`, `ivanti`  
 **Product guide:** [pulse-ivanti.md](Pulse-Ivanti)
 

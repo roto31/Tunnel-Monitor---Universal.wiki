@@ -4,6 +4,10 @@
 
 # WireGuard
 
+<!-- quip -->
+> 💬 **alex.freelance:** Lean, quick, and it still wants a handshake first. 🤝
+<!-- /quip -->
+
 **vpn_type:** `wireguard`  
 **Reference:** WireGuard protocol specification; wireguard-tools `wg(8)` / `wg-quick(8)`
 
@@ -131,6 +135,10 @@ Monitoring hosts should run `uvpn check` under the same privileges that can exec
 
 ---
 
+<!-- quip -->
+> 💬 **alex.freelance:** Barely says hello and it's already in.
+<!-- /quip -->
+
 ## 4. Connection lifecycle
 
 | Condition | Interpretation |
@@ -160,6 +168,10 @@ WireGuard uses pre-shared public keys in config—no username/password phase. uv
 
 ---
 
+<!-- quip -->
+> 💬 **alex.freelance:** Not much of a talker afterward.
+<!-- /quip -->
+
 ## 7. Logging and diagnostics
 
 Kernel and module messages appear in system logs; `wg` itself is quiet. Use `tcpdump` on UDP listen port for path debugging outside uvpn.
@@ -171,6 +183,10 @@ Kernel and module messages appear in system logs; `wg` itself is quiet. Use `tcp
 `wg` exits non-zero when interface missing—uvpn reports unsupported or daemon down.
 
 ---
+
+<!-- quip -->
+> 💬 **alex.freelance:** Check the handshake first.
+<!-- /quip -->
 
 ## 9. Product troubleshooting
 

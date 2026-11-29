@@ -1,5 +1,33 @@
 # Linux install
 
+<!-- quip -->
+> ☕ **Chapter 7 of 12: Translation services**
+>
+> **Maya:** Jordan, tell Alex what I meant by "I like a thorough install."
+>
+> **Jordan:** She wants all the dependencies.
+>
+> 📱 *Sam, by text:* Wrong. Try again.
+>
+> **Jordan:** She wants... someone who doesn't skip steps?
+>
+> **Maya:** *Better.*
+>
+> **Jordan:** Wait. Was the Pulse thing also this?
+>
+> 📱 *Sam, by text:* There it is.
+>
+> *Maya stood. "I need a minute." It was nine. She came back with her hair redone, damp wrists, the jacket still zipped and a very calm face.*
+>
+> **Alex:** Was there a line?
+>
+> **Maya:** No line. I just didn't rush.
+>
+> **Jordan:** ...Oh.
+>
+> [← Previous](Pulse-Ivanti) · **[Next chapter →](Architecture)**
+<!-- /quip -->
+
 Full guide: [docs/platform-linux/installation.md](https://github.com/roto31/Tunnel-Monitor---Universal/blob/main/docs/platform-linux/installation.md)
 
 ## Quick install

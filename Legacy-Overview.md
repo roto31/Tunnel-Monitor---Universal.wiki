@@ -1,5 +1,9 @@
 # Legacy Overview
 
+<!-- quip -->
+> 💬 **sam_is_the_noc:** We have history. I don't recommend starting something new with it.
+<!-- /quip -->
+
 > **Archived.** The bash UniFi/site-specific tunnel monitor. For new deployments use **uvpn** — [Getting Started](Getting-Started).
 
 ## What it is

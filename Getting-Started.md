@@ -4,6 +4,20 @@
 
 # Getting Started
 
+<!-- quip -->
+> ☕ **Chapter 2 of 12: Hello, in writing**
+>
+> *Alex arrived at 8:58, sat down across from her, smiled at the table and opened a laptop. Not one word came out. Then her screen lit.*
+>
+> <img src="images/story/chapter02-1.svg" width="360" alt="alex.freelance: Hi. I&#x27;m the one across from you. maya_ships_it: I noticed. Are we really doing this? alex.freelance: I&#x27;m better in here. Is that all right?">
+>
+> *She looked at Alex for a long moment. Alex looked very hard at a spoon.*
+>
+> <img src="images/story/chapter02-2.svg" width="360" alt="maya_ships_it: It&#x27;s more than all right. Take me through it again from the start.">
+>
+> [← Previous](Home) · **[Next chapter →](macOS-Install)**
+<!-- /quip -->
+
 You are setting up **insurance**, not homework: a scheduled check that answers whether your VPN client’s story matches the network path you need—before a demo, a deadline, or a Slack ping at 11 p.m.
 
 ## Prerequisites

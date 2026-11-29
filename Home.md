@@ -8,21 +8,29 @@
 
 ---
 
+<!-- story -->
 ## The afternoon everyone remembers
 
-Picture a Tuesday that should have been ordinary.
+*A story about consenting adults and very real kinds of trouble. Fiction.*
 
-**Maya** — contract PM on a **MacBook**, **GlobalProtect** green, client demo in twenty minutes. The project share spins forever. Reboot, reconnect, still nothing. Later: tunnel “up” but split-tunnel routes never included the share. The UI did not lie; it did not tell the whole story.
+**Maya** missed her demo to a green icon that said Connected, and by midnight she was still wound tight. **Alex** knew that exact green, took it slowly and showed her what's under the covers. **Jordan** had a Pulse problem and, after some prompting, shared all of it. **Sam** only meant to watch.
 
-**Jordan** — grad student on **Ubuntu**, **Pulse/Ivanti** “connected,” lab share unreachable for days. Fix: **Trusted Server** missing on a rebuilt image.
+<img src="images/story/forum-right-button.svg" width="360" alt="Alex tells Maya the right button is Run check">
 
-**Alex** — freelancer, **FortiClient** + **Pulse** on one **Mac**, tired of debugging their own clients. *(On **iPhone**, client VPN is common; **uvpn does not run on iOS today**—monitor from macOS/Linux or [Status Portal](Status-Portal) on the host.)*
+uvpn told Maya *where* it hurt: `VPN_NEGOTIATION_FAILED`. IT fixed the route in the morning, and coffee was at 9.
 
-**Sam** — twelve-person company, one “network person.” Slack: “VPN’s broken.” Stale **DDNS** after a remote DHCP change. Ten-minute fix, evening gone. Sam *is* the NOC.
-
-They did not fail at technology. They failed at **visibility**: *client fine* vs *work reachable*.
+**[Read the whole thing on the main page](https://github.com/roto31/Tunnel-Monitor---Universal#the-afternoon-everyone-remembers)**. Down here the documentation is all business. The people in the margins are not.
 
 **uvpn** runs on **Linux and macOS**, compares VPN client state to probes you care about, and names the mismatch (`VPN_NEGOTIATION_FAILED`, `DDNS_DRIFT`, …) before you fix the wrong layer. It is **not** a VPN client.
+
+> ☕ **Chapter 1 of 12: Coffee at 9**
+>
+> *Maya said nine. She was there at 8:30, with the good table, her MacBook open and the thread already up.*
+>
+> <img src="images/story/chapter01-1.svg" width="360" alt="maya_ships_it: I&#x27;m here. Corner table. I saved three chairs. Don&#x27;t make me wait. sam_is_the_noc: I&#x27;m not coming. I&#x27;ll just follow along. maya_ships_it: Three chairs, Sam. sam_is_the_noc: I can count.">
+>
+> **[Next chapter →](Getting-Started)**
+<!-- /story -->
 
 | Situation | Fact |
 |-----------|------|

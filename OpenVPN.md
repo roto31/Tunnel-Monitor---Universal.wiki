@@ -4,6 +4,10 @@
 
 # OpenVPN
 
+<!-- quip -->
+> 💬 **sam_is_the_noc:** Open. My calendar since the paperwork cleared.
+<!-- /quip -->
+
 **vpn_type:** `openvpn`  
 **Reference:** OpenVPN 2.x community management interface and protocol overview
 
@@ -154,6 +158,10 @@ Bind management to loopback (`127.0.0.1`) or a Unix socket; the protocol is clea
 
 ---
 
+<!-- quip -->
+> 💬 **sam_is_the_noc:** I remember the honeymoon phase.
+<!-- /quip -->
+
 ## 4. Connection lifecycle
 
 Documented client states include **CONNECTING**, **CONNECTED**, **RECONNECTING**, **EXITING**, and **SECONDARY** (secondary process). uvpn maps CONNECTED to tunnel-up; RECONNECTING may appear as degraded depending on probe results.
@@ -176,6 +184,10 @@ Authentication stacks (certificates, username/password, MFA plugins) are configu
 
 ---
 
+<!-- quip -->
+> 💬 **sam_is_the_noc:** Receipts.
+<!-- /quip -->
+
 ## 7. Logging and diagnostics
 
 Management `log` returns recent events; file-based logs remain the source for deep troubleshooting. Increase `verb` in profile for detail.
@@ -187,6 +199,10 @@ Management `log` returns recent events; file-based logs remain the source for de
 Process exit codes reflect daemon shutdown or fatal errors—not minute-to-minute tunnel health. uvpn prefers management state over PID checks.
 
 ---
+
+<!-- quip -->
+> 💬 **sam_is_the_noc:** This is where we talk about our problems.
+<!-- /quip -->
 
 ## 9. Product troubleshooting
 

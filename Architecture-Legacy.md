@@ -1,5 +1,9 @@
 # Legacy Architecture
 
+<!-- quip -->
+> 💬 **sam_is_the_noc:** The older model. Still knows a few moves.
+<!-- /quip -->
+
 > Archived bash **tunnel-monitor-core v2**. Universal product: [Architecture](Architecture).
 
 See:

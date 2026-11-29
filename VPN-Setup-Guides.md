@@ -1,5 +1,11 @@
 # VPN setup guides
 
+<!-- quip -->
+> 💬 **alex.freelance:** Everybody has a type.
+>
+> 💬 **maya_ships_it:** I'm learning mine.
+<!-- /quip -->
+
 ## Audience
 
 | Role | Read |

@@ -4,6 +4,10 @@
 
 # Troubleshooting — WireGuard
 
+<!-- quip -->
+> 💬 **alex.freelance:** No handshake, no second date. 🤝
+<!-- /quip -->
+
 **vpn_type:** `wireguard`  
 **Product guide:** [wireguard.md](WireGuard)
 
@@ -72,6 +76,10 @@ flowchart TD
 Handshake fresh + LAN fail is common with **too-narrow AllowedIPs**.
 
 ---
+
+<!-- quip -->
+> 💬 **maya_ships_it:** Ask first.
+<!-- /quip -->
 
 ## Permissions
 

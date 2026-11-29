@@ -4,6 +4,10 @@
 
 # Troubleshooting — Palo Alto GlobalProtect
 
+<!-- quip -->
+> 💬 **maya_ships_it:** Breathe. Then check the routes before you reboot again.
+<!-- /quip -->
+
 **vpn_type:** `globalprotect`, `gp`  
 **Product guide:** [palo-alto-globalprotect.md](Palo-Alto-GlobalProtect)
 

@@ -4,6 +4,10 @@
 
 # Troubleshooting — Generic reachability
 
+<!-- quip -->
+> 💬 **jordan.thesis:** I don't know what you are, but I'd like to help.
+<!-- /quip -->
+
 **vpn_type:** `generic`  
 Use when **no vendor CLI** is installed or you only need ICMP/DDNS probes.
 

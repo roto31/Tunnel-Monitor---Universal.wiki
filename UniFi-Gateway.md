@@ -1,5 +1,35 @@
 # UniFi Gateway
 
+<!-- quip -->
+> ☕ **Chapter 10 of 12: Two tables over**
+>
+> *Maya sent a message and watched a man two tables over laugh at his phone.*
+>
+> **Maya:** Sam.
+>
+> **Sam:** Coincidence.
+>
+> **Maya:** He's wearing a UniFi shirt.
+>
+> **Sam:** ...I was in the area. I like to watch things stay up.
+>
+> **Maya:** There's a chair here.
+>
+> **Sam:** I'm comfortable where I am.
+>
+> *He did not look comfortable. He looked like a man who had ironed the shirt.*
+>
+> *Sam crossed one leg, uncrossed it and moved his chair under the table. Then he went for a refill, by the long way. He was gone a while and came back with the cup still empty.*
+>
+> **Maya:** No coffee?
+>
+> **Sam:** Forgot what I went for.
+>
+> <img src="images/story/sam-up.svg" width="360" alt="Sam&#x27;s Tunnel Monitor showing UP and healthy">
+>
+> [← Previous](Scheduling) · **[Next chapter →](Troubleshooting-Universal)**
+<!-- /quip -->
+
 **Paths:** `adapters/unifi-gateway/` (v2 adapter) or `Public/unifi/` (sanitized bundle)
 
 **Install root:** `/data/tunnel-monitor/` (survives UniFi firmware updates)

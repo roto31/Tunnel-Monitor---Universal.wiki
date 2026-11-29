@@ -4,6 +4,10 @@
 
 # IPsec / IKEv2
 
+<!-- quip -->
+> 💬 **sam_is_the_noc:** Phase one, phase two. Nobody rushes this one.
+<!-- /quip -->
+
 **vpn_type:** `ipsec` or `ikev2`  
 **Reference:** strongSwan swanctl documentation; RFC 7296 (IKEv2); RFC 4301 (IPsec architecture)
 
@@ -142,6 +146,10 @@ When only `starter` + `ipsec.conf` exist, set `"ipsec_tool": "ipsec"` in config 
 
 ---
 
+<!-- quip -->
+> 💬 **sam_is_the_noc:** Negotiate, agree, rekey, repeat.
+<!-- /quip -->
+
 ## 4. Connection lifecycle
 
 | Phase | Meaning |
@@ -171,6 +179,10 @@ Authentication methods include pre-shared keys, public key certificates, and EAP
 
 ---
 
+<!-- quip -->
+> 💬 **sam_is_the_noc:** Every proposal, including the rejected ones. Ouch.
+<!-- /quip -->
+
 ## 7. Logging and diagnostics
 
 ```bash
@@ -187,6 +199,10 @@ Increase charon debug classes in strongSwan.conf for negotiation traces.
 swanctl returns error when daemon stopped or VICI socket missing—map to VPN_DAEMON_DOWN or unsupported.
 
 ---
+
+<!-- quip -->
+> 💬 **sam_is_the_noc:** No proposal chosen. Story of my year.
+<!-- /quip -->
 
 ## 9. Product troubleshooting
 
